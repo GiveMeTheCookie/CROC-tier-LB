@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-02T01:56:58.679Z",
+  "fetchedAt": "2026-12-03T06:53:56.358Z",
   "rows": [
     {
       "name": "KnightOfFaith",
@@ -65562,6 +65562,19 @@
       "rank": 43
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 44
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -65572,7 +65585,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 44
+      "rank": 45
     },
     {
       "name": "FrankPE",
@@ -65585,7 +65598,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 45
+      "rank": 46
     },
     {
       "name": "BEEENY",
@@ -65598,7 +65611,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 46
+      "rank": 47
     },
     {
       "name": "thebiggestbound",
@@ -65611,7 +65624,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 47
+      "rank": 48
     },
     {
       "name": "ArcherOfDarkness",
@@ -65624,7 +65637,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 48
+      "rank": 49
     },
     {
       "name": "Scopop",
@@ -65634,19 +65647,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 49
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -66212,6 +66212,19 @@
       "rank": 93
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 94
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -66222,7 +66235,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 94
+      "rank": 95
     },
     {
       "name": "FrankPE",
@@ -66235,7 +66248,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 95
+      "rank": 96
     },
     {
       "name": "BEEENY",
@@ -66248,7 +66261,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 96
+      "rank": 97
     },
     {
       "name": "thebiggestbound",
@@ -66261,7 +66274,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 97
+      "rank": 98
     },
     {
       "name": "ArcherOfDarkness",
@@ -66274,7 +66287,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 98
+      "rank": 99
     },
     {
       "name": "Scopop",
@@ -66284,19 +66297,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 99
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -66862,6 +66862,19 @@
       "rank": 143
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 144
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -66872,7 +66885,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 144
+      "rank": 145
     },
     {
       "name": "FrankPE",
@@ -66885,7 +66898,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 145
+      "rank": 146
     },
     {
       "name": "BEEENY",
@@ -66898,7 +66911,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 146
+      "rank": 147
     },
     {
       "name": "thebiggestbound",
@@ -66911,7 +66924,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 147
+      "rank": 148
     },
     {
       "name": "ArcherOfDarkness",
@@ -66924,7 +66937,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 148
+      "rank": 149
     },
     {
       "name": "Scopop",
@@ -66934,19 +66947,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 149
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -67512,6 +67512,19 @@
       "rank": 193
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 194
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -67522,7 +67535,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 194
+      "rank": 195
     },
     {
       "name": "FrankPE",
@@ -67535,7 +67548,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 195
+      "rank": 196
     },
     {
       "name": "BEEENY",
@@ -67548,7 +67561,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 196
+      "rank": 197
     },
     {
       "name": "thebiggestbound",
@@ -67561,7 +67574,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 197
+      "rank": 198
     },
     {
       "name": "ArcherOfDarkness",
@@ -67574,7 +67587,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 198
+      "rank": 199
     },
     {
       "name": "Scopop",
@@ -67584,19 +67597,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 199
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -68162,6 +68162,19 @@
       "rank": 243
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 244
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -68172,7 +68185,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 244
+      "rank": 245
     },
     {
       "name": "FrankPE",
@@ -68185,7 +68198,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 245
+      "rank": 246
     },
     {
       "name": "BEEENY",
@@ -68198,7 +68211,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 246
+      "rank": 247
     },
     {
       "name": "thebiggestbound",
@@ -68211,7 +68224,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 247
+      "rank": 248
     },
     {
       "name": "ArcherOfDarkness",
@@ -68224,7 +68237,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 248
+      "rank": 249
     },
     {
       "name": "Scopop",
@@ -68234,19 +68247,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 249
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -68812,6 +68812,19 @@
       "rank": 293
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 294
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -68822,7 +68835,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 294
+      "rank": 295
     },
     {
       "name": "FrankPE",
@@ -68835,7 +68848,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 295
+      "rank": 296
     },
     {
       "name": "BEEENY",
@@ -68848,7 +68861,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 296
+      "rank": 297
     },
     {
       "name": "thebiggestbound",
@@ -68861,7 +68874,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 297
+      "rank": 298
     },
     {
       "name": "ArcherOfDarkness",
@@ -68874,7 +68887,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 298
+      "rank": 299
     },
     {
       "name": "Scopop",
@@ -68884,19 +68897,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 299
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -69462,6 +69462,19 @@
       "rank": 343
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 344
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -69472,7 +69485,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 344
+      "rank": 345
     },
     {
       "name": "FrankPE",
@@ -69485,7 +69498,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 345
+      "rank": 346
     },
     {
       "name": "BEEENY",
@@ -69498,7 +69511,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 346
+      "rank": 347
     },
     {
       "name": "thebiggestbound",
@@ -69511,7 +69524,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 347
+      "rank": 348
     },
     {
       "name": "ArcherOfDarkness",
@@ -69524,7 +69537,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 348
+      "rank": 349
     },
     {
       "name": "Scopop",
@@ -69534,19 +69547,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 349
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -70112,6 +70112,19 @@
       "rank": 393
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 394
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -70122,7 +70135,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 394
+      "rank": 395
     },
     {
       "name": "FrankPE",
@@ -70135,7 +70148,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 395
+      "rank": 396
     },
     {
       "name": "BEEENY",
@@ -70148,7 +70161,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 396
+      "rank": 397
     },
     {
       "name": "thebiggestbound",
@@ -70161,7 +70174,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 397
+      "rank": 398
     },
     {
       "name": "ArcherOfDarkness",
@@ -70174,7 +70187,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 398
+      "rank": 399
     },
     {
       "name": "Scopop",
@@ -70184,19 +70197,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 399
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -70762,6 +70762,19 @@
       "rank": 443
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 444
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -70772,7 +70785,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 444
+      "rank": 445
     },
     {
       "name": "FrankPE",
@@ -70785,7 +70798,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 445
+      "rank": 446
     },
     {
       "name": "BEEENY",
@@ -70798,7 +70811,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 446
+      "rank": 447
     },
     {
       "name": "thebiggestbound",
@@ -70811,7 +70824,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 447
+      "rank": 448
     },
     {
       "name": "ArcherOfDarkness",
@@ -70824,7 +70837,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 448
+      "rank": 449
     },
     {
       "name": "Scopop",
@@ -70834,19 +70847,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 449
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -71412,6 +71412,19 @@
       "rank": 493
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 494
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -71422,7 +71435,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 494
+      "rank": 495
     },
     {
       "name": "FrankPE",
@@ -71435,7 +71448,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 495
+      "rank": 496
     },
     {
       "name": "BEEENY",
@@ -71448,7 +71461,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 496
+      "rank": 497
     },
     {
       "name": "thebiggestbound",
@@ -71461,7 +71474,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 497
+      "rank": 498
     },
     {
       "name": "ArcherOfDarkness",
@@ -71474,7 +71487,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 498
+      "rank": 499
     },
     {
       "name": "Scopop",
@@ -71484,19 +71497,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 499
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -72062,6 +72062,19 @@
       "rank": 543
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 544
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -72072,7 +72085,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 544
+      "rank": 545
     },
     {
       "name": "FrankPE",
@@ -72085,7 +72098,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 545
+      "rank": 546
     },
     {
       "name": "BEEENY",
@@ -72098,7 +72111,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 546
+      "rank": 547
     },
     {
       "name": "thebiggestbound",
@@ -72111,7 +72124,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 547
+      "rank": 548
     },
     {
       "name": "ArcherOfDarkness",
@@ -72124,7 +72137,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 548
+      "rank": 549
     },
     {
       "name": "Scopop",
@@ -72134,19 +72147,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 549
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -72712,6 +72712,19 @@
       "rank": 593
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 594
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -72722,7 +72735,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 594
+      "rank": 595
     },
     {
       "name": "FrankPE",
@@ -72735,7 +72748,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 595
+      "rank": 596
     },
     {
       "name": "BEEENY",
@@ -72748,7 +72761,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 596
+      "rank": 597
     },
     {
       "name": "thebiggestbound",
@@ -72761,7 +72774,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 597
+      "rank": 598
     },
     {
       "name": "ArcherOfDarkness",
@@ -72774,7 +72787,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 598
+      "rank": 599
     },
     {
       "name": "Scopop",
@@ -72784,19 +72797,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 599
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -73362,6 +73362,19 @@
       "rank": 643
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 644
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -73372,7 +73385,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 644
+      "rank": 645
     },
     {
       "name": "FrankPE",
@@ -73385,7 +73398,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 645
+      "rank": 646
     },
     {
       "name": "BEEENY",
@@ -73398,7 +73411,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 646
+      "rank": 647
     },
     {
       "name": "thebiggestbound",
@@ -73411,7 +73424,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 647
+      "rank": 648
     },
     {
       "name": "ArcherOfDarkness",
@@ -73424,7 +73437,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 648
+      "rank": 649
     },
     {
       "name": "Scopop",
@@ -73434,19 +73447,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 649
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -74012,6 +74012,19 @@
       "rank": 693
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 694
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -74022,7 +74035,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 694
+      "rank": 695
     },
     {
       "name": "FrankPE",
@@ -74035,7 +74048,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 695
+      "rank": 696
     },
     {
       "name": "BEEENY",
@@ -74048,7 +74061,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 696
+      "rank": 697
     },
     {
       "name": "thebiggestbound",
@@ -74061,7 +74074,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 697
+      "rank": 698
     },
     {
       "name": "ArcherOfDarkness",
@@ -74074,7 +74087,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 698
+      "rank": 699
     },
     {
       "name": "Scopop",
@@ -74084,19 +74097,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 699
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -74662,6 +74662,19 @@
       "rank": 743
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 744
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -74672,7 +74685,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 744
+      "rank": 745
     },
     {
       "name": "FrankPE",
@@ -74685,7 +74698,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 745
+      "rank": 746
     },
     {
       "name": "BEEENY",
@@ -74698,7 +74711,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 746
+      "rank": 747
     },
     {
       "name": "thebiggestbound",
@@ -74711,7 +74724,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 747
+      "rank": 748
     },
     {
       "name": "ArcherOfDarkness",
@@ -74724,7 +74737,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 748
+      "rank": 749
     },
     {
       "name": "Scopop",
@@ -74734,19 +74747,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 749
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -75312,6 +75312,19 @@
       "rank": 793
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 794
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -75322,7 +75335,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 794
+      "rank": 795
     },
     {
       "name": "FrankPE",
@@ -75335,7 +75348,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 795
+      "rank": 796
     },
     {
       "name": "BEEENY",
@@ -75348,7 +75361,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 796
+      "rank": 797
     },
     {
       "name": "thebiggestbound",
@@ -75361,7 +75374,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 797
+      "rank": 798
     },
     {
       "name": "ArcherOfDarkness",
@@ -75374,7 +75387,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 798
+      "rank": 799
     },
     {
       "name": "Scopop",
@@ -75384,19 +75397,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 799
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -75962,6 +75962,19 @@
       "rank": 843
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 844
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -75972,7 +75985,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 844
+      "rank": 845
     },
     {
       "name": "FrankPE",
@@ -75985,7 +75998,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 845
+      "rank": 846
     },
     {
       "name": "BEEENY",
@@ -75998,7 +76011,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 846
+      "rank": 847
     },
     {
       "name": "thebiggestbound",
@@ -76011,7 +76024,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 847
+      "rank": 848
     },
     {
       "name": "ArcherOfDarkness",
@@ -76024,7 +76037,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 848
+      "rank": 849
     },
     {
       "name": "Scopop",
@@ -76034,19 +76047,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 849
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -76612,6 +76612,19 @@
       "rank": 893
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 894
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -76622,7 +76635,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 894
+      "rank": 895
     },
     {
       "name": "FrankPE",
@@ -76635,7 +76648,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 895
+      "rank": 896
     },
     {
       "name": "BEEENY",
@@ -76648,7 +76661,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 896
+      "rank": 897
     },
     {
       "name": "thebiggestbound",
@@ -76661,7 +76674,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 897
+      "rank": 898
     },
     {
       "name": "ArcherOfDarkness",
@@ -76674,7 +76687,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 898
+      "rank": 899
     },
     {
       "name": "Scopop",
@@ -76684,19 +76697,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 899
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -77262,6 +77262,19 @@
       "rank": 943
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 944
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -77272,7 +77285,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 944
+      "rank": 945
     },
     {
       "name": "FrankPE",
@@ -77285,7 +77298,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 945
+      "rank": 946
     },
     {
       "name": "BEEENY",
@@ -77298,7 +77311,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 946
+      "rank": 947
     },
     {
       "name": "thebiggestbound",
@@ -77311,7 +77324,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 947
+      "rank": 948
     },
     {
       "name": "ArcherOfDarkness",
@@ -77324,7 +77337,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 948
+      "rank": 949
     },
     {
       "name": "Scopop",
@@ -77334,19 +77347,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 949
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -77912,6 +77912,19 @@
       "rank": 993
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 994
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -77922,7 +77935,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 994
+      "rank": 995
     },
     {
       "name": "FrankPE",
@@ -77935,7 +77948,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 995
+      "rank": 996
     },
     {
       "name": "BEEENY",
@@ -77948,7 +77961,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 996
+      "rank": 997
     },
     {
       "name": "thebiggestbound",
@@ -77961,7 +77974,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 997
+      "rank": 998
     },
     {
       "name": "ArcherOfDarkness",
@@ -77974,7 +77987,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 998
+      "rank": 999
     },
     {
       "name": "Scopop",
@@ -77984,19 +77997,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 999
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -78562,6 +78562,19 @@
       "rank": 1043
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1044
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -78572,7 +78585,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1044
+      "rank": 1045
     },
     {
       "name": "FrankPE",
@@ -78585,7 +78598,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1045
+      "rank": 1046
     },
     {
       "name": "BEEENY",
@@ -78598,7 +78611,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1046
+      "rank": 1047
     },
     {
       "name": "thebiggestbound",
@@ -78611,7 +78624,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1047
+      "rank": 1048
     },
     {
       "name": "ArcherOfDarkness",
@@ -78624,7 +78637,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1048
+      "rank": 1049
     },
     {
       "name": "Scopop",
@@ -78634,19 +78647,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1049
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -79212,6 +79212,19 @@
       "rank": 1093
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1094
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -79222,7 +79235,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1094
+      "rank": 1095
     },
     {
       "name": "FrankPE",
@@ -79235,7 +79248,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1095
+      "rank": 1096
     },
     {
       "name": "BEEENY",
@@ -79248,7 +79261,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1096
+      "rank": 1097
     },
     {
       "name": "thebiggestbound",
@@ -79261,7 +79274,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1097
+      "rank": 1098
     },
     {
       "name": "ArcherOfDarkness",
@@ -79274,7 +79287,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1098
+      "rank": 1099
     },
     {
       "name": "Scopop",
@@ -79284,19 +79297,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1099
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -79862,6 +79862,19 @@
       "rank": 1143
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1144
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -79872,7 +79885,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1144
+      "rank": 1145
     },
     {
       "name": "FrankPE",
@@ -79885,7 +79898,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1145
+      "rank": 1146
     },
     {
       "name": "BEEENY",
@@ -79898,7 +79911,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1146
+      "rank": 1147
     },
     {
       "name": "thebiggestbound",
@@ -79911,7 +79924,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1147
+      "rank": 1148
     },
     {
       "name": "ArcherOfDarkness",
@@ -79924,7 +79937,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1148
+      "rank": 1149
     },
     {
       "name": "Scopop",
@@ -79934,19 +79947,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1149
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -80512,6 +80512,19 @@
       "rank": 1193
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1194
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -80522,7 +80535,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1194
+      "rank": 1195
     },
     {
       "name": "FrankPE",
@@ -80535,7 +80548,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1195
+      "rank": 1196
     },
     {
       "name": "BEEENY",
@@ -80548,7 +80561,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1196
+      "rank": 1197
     },
     {
       "name": "thebiggestbound",
@@ -80561,7 +80574,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1197
+      "rank": 1198
     },
     {
       "name": "ArcherOfDarkness",
@@ -80574,7 +80587,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1198
+      "rank": 1199
     },
     {
       "name": "Scopop",
@@ -80584,19 +80597,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1199
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -81162,6 +81162,19 @@
       "rank": 1243
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1244
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -81172,7 +81185,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1244
+      "rank": 1245
     },
     {
       "name": "FrankPE",
@@ -81185,7 +81198,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1245
+      "rank": 1246
     },
     {
       "name": "BEEENY",
@@ -81198,7 +81211,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1246
+      "rank": 1247
     },
     {
       "name": "thebiggestbound",
@@ -81211,7 +81224,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1247
+      "rank": 1248
     },
     {
       "name": "ArcherOfDarkness",
@@ -81224,7 +81237,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1248
+      "rank": 1249
     },
     {
       "name": "Scopop",
@@ -81234,19 +81247,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1249
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -81812,6 +81812,19 @@
       "rank": 1293
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1294
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -81822,7 +81835,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1294
+      "rank": 1295
     },
     {
       "name": "FrankPE",
@@ -81835,7 +81848,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1295
+      "rank": 1296
     },
     {
       "name": "BEEENY",
@@ -81848,7 +81861,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1296
+      "rank": 1297
     },
     {
       "name": "thebiggestbound",
@@ -81861,7 +81874,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1297
+      "rank": 1298
     },
     {
       "name": "ArcherOfDarkness",
@@ -81874,7 +81887,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1298
+      "rank": 1299
     },
     {
       "name": "Scopop",
@@ -81884,19 +81897,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1299
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -82462,6 +82462,19 @@
       "rank": 1343
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1344
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -82472,7 +82485,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1344
+      "rank": 1345
     },
     {
       "name": "FrankPE",
@@ -82485,7 +82498,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1345
+      "rank": 1346
     },
     {
       "name": "BEEENY",
@@ -82498,7 +82511,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1346
+      "rank": 1347
     },
     {
       "name": "thebiggestbound",
@@ -82511,7 +82524,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1347
+      "rank": 1348
     },
     {
       "name": "ArcherOfDarkness",
@@ -82524,7 +82537,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1348
+      "rank": 1349
     },
     {
       "name": "Scopop",
@@ -82534,19 +82547,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1349
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -83112,6 +83112,19 @@
       "rank": 1393
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1394
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -83122,7 +83135,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1394
+      "rank": 1395
     },
     {
       "name": "FrankPE",
@@ -83135,7 +83148,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1395
+      "rank": 1396
     },
     {
       "name": "BEEENY",
@@ -83148,7 +83161,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1396
+      "rank": 1397
     },
     {
       "name": "thebiggestbound",
@@ -83161,7 +83174,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1397
+      "rank": 1398
     },
     {
       "name": "ArcherOfDarkness",
@@ -83174,7 +83187,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1398
+      "rank": 1399
     },
     {
       "name": "Scopop",
@@ -83184,19 +83197,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1399
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -83762,6 +83762,19 @@
       "rank": 1443
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1444
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -83772,7 +83785,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1444
+      "rank": 1445
     },
     {
       "name": "FrankPE",
@@ -83785,7 +83798,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1445
+      "rank": 1446
     },
     {
       "name": "BEEENY",
@@ -83798,7 +83811,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1446
+      "rank": 1447
     },
     {
       "name": "thebiggestbound",
@@ -83811,7 +83824,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1447
+      "rank": 1448
     },
     {
       "name": "ArcherOfDarkness",
@@ -83824,7 +83837,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1448
+      "rank": 1449
     },
     {
       "name": "Scopop",
@@ -83834,19 +83847,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1449
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -84412,6 +84412,19 @@
       "rank": 1493
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1494
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -84422,7 +84435,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1494
+      "rank": 1495
     },
     {
       "name": "FrankPE",
@@ -84435,7 +84448,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1495
+      "rank": 1496
     },
     {
       "name": "BEEENY",
@@ -84448,7 +84461,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1496
+      "rank": 1497
     },
     {
       "name": "thebiggestbound",
@@ -84461,7 +84474,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1497
+      "rank": 1498
     },
     {
       "name": "ArcherOfDarkness",
@@ -84474,7 +84487,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1498
+      "rank": 1499
     },
     {
       "name": "Scopop",
@@ -84484,19 +84497,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1499
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -85062,6 +85062,19 @@
       "rank": 1543
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1544
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -85072,7 +85085,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1544
+      "rank": 1545
     },
     {
       "name": "FrankPE",
@@ -85085,7 +85098,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1545
+      "rank": 1546
     },
     {
       "name": "BEEENY",
@@ -85098,7 +85111,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1546
+      "rank": 1547
     },
     {
       "name": "thebiggestbound",
@@ -85111,7 +85124,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1547
+      "rank": 1548
     },
     {
       "name": "ArcherOfDarkness",
@@ -85124,7 +85137,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1548
+      "rank": 1549
     },
     {
       "name": "Scopop",
@@ -85134,19 +85147,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1549
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -85712,6 +85712,19 @@
       "rank": 1593
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1594
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -85722,7 +85735,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1594
+      "rank": 1595
     },
     {
       "name": "FrankPE",
@@ -85735,7 +85748,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1595
+      "rank": 1596
     },
     {
       "name": "BEEENY",
@@ -85748,7 +85761,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1596
+      "rank": 1597
     },
     {
       "name": "thebiggestbound",
@@ -85761,7 +85774,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1597
+      "rank": 1598
     },
     {
       "name": "ArcherOfDarkness",
@@ -85774,7 +85787,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1598
+      "rank": 1599
     },
     {
       "name": "Scopop",
@@ -85784,19 +85797,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1599
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -86362,6 +86362,19 @@
       "rank": 1643
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1644
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -86372,7 +86385,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1644
+      "rank": 1645
     },
     {
       "name": "FrankPE",
@@ -86385,7 +86398,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1645
+      "rank": 1646
     },
     {
       "name": "BEEENY",
@@ -86398,7 +86411,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1646
+      "rank": 1647
     },
     {
       "name": "thebiggestbound",
@@ -86411,7 +86424,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1647
+      "rank": 1648
     },
     {
       "name": "ArcherOfDarkness",
@@ -86424,7 +86437,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1648
+      "rank": 1649
     },
     {
       "name": "Scopop",
@@ -86434,19 +86447,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1649
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -87012,6 +87012,19 @@
       "rank": 1693
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1694
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -87022,7 +87035,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1694
+      "rank": 1695
     },
     {
       "name": "FrankPE",
@@ -87035,7 +87048,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1695
+      "rank": 1696
     },
     {
       "name": "BEEENY",
@@ -87048,7 +87061,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1696
+      "rank": 1697
     },
     {
       "name": "thebiggestbound",
@@ -87061,7 +87074,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1697
+      "rank": 1698
     },
     {
       "name": "ArcherOfDarkness",
@@ -87074,7 +87087,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1698
+      "rank": 1699
     },
     {
       "name": "Scopop",
@@ -87084,19 +87097,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1699
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -87662,6 +87662,19 @@
       "rank": 1743
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1744
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -87672,7 +87685,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1744
+      "rank": 1745
     },
     {
       "name": "FrankPE",
@@ -87685,7 +87698,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1745
+      "rank": 1746
     },
     {
       "name": "BEEENY",
@@ -87698,7 +87711,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1746
+      "rank": 1747
     },
     {
       "name": "thebiggestbound",
@@ -87711,7 +87724,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1747
+      "rank": 1748
     },
     {
       "name": "ArcherOfDarkness",
@@ -87724,7 +87737,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1748
+      "rank": 1749
     },
     {
       "name": "Scopop",
@@ -87734,19 +87747,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1749
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -88312,6 +88312,19 @@
       "rank": 1793
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1794
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -88322,7 +88335,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1794
+      "rank": 1795
     },
     {
       "name": "FrankPE",
@@ -88335,7 +88348,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1795
+      "rank": 1796
     },
     {
       "name": "BEEENY",
@@ -88348,7 +88361,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1796
+      "rank": 1797
     },
     {
       "name": "thebiggestbound",
@@ -88361,7 +88374,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1797
+      "rank": 1798
     },
     {
       "name": "ArcherOfDarkness",
@@ -88374,7 +88387,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1798
+      "rank": 1799
     },
     {
       "name": "Scopop",
@@ -88384,19 +88397,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1799
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -88962,6 +88962,19 @@
       "rank": 1843
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1844
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -88972,7 +88985,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1844
+      "rank": 1845
     },
     {
       "name": "FrankPE",
@@ -88985,7 +88998,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1845
+      "rank": 1846
     },
     {
       "name": "BEEENY",
@@ -88998,7 +89011,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1846
+      "rank": 1847
     },
     {
       "name": "thebiggestbound",
@@ -89011,7 +89024,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1847
+      "rank": 1848
     },
     {
       "name": "ArcherOfDarkness",
@@ -89024,7 +89037,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1848
+      "rank": 1849
     },
     {
       "name": "Scopop",
@@ -89034,19 +89047,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1849
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -89612,6 +89612,19 @@
       "rank": 1893
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1894
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -89622,7 +89635,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1894
+      "rank": 1895
     },
     {
       "name": "FrankPE",
@@ -89635,7 +89648,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1895
+      "rank": 1896
     },
     {
       "name": "BEEENY",
@@ -89648,7 +89661,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1896
+      "rank": 1897
     },
     {
       "name": "thebiggestbound",
@@ -89661,7 +89674,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1897
+      "rank": 1898
     },
     {
       "name": "ArcherOfDarkness",
@@ -89674,7 +89687,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1898
+      "rank": 1899
     },
     {
       "name": "Scopop",
@@ -89684,19 +89697,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1899
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -90262,6 +90262,19 @@
       "rank": 1943
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1944
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -90272,7 +90285,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1944
+      "rank": 1945
     },
     {
       "name": "FrankPE",
@@ -90285,7 +90298,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1945
+      "rank": 1946
     },
     {
       "name": "BEEENY",
@@ -90298,7 +90311,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1946
+      "rank": 1947
     },
     {
       "name": "thebiggestbound",
@@ -90311,7 +90324,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1947
+      "rank": 1948
     },
     {
       "name": "ArcherOfDarkness",
@@ -90324,7 +90337,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1948
+      "rank": 1949
     },
     {
       "name": "Scopop",
@@ -90334,19 +90347,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1949
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -90912,6 +90912,19 @@
       "rank": 1993
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1994
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -90922,7 +90935,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1994
+      "rank": 1995
     },
     {
       "name": "FrankPE",
@@ -90935,7 +90948,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1995
+      "rank": 1996
     },
     {
       "name": "BEEENY",
@@ -90948,7 +90961,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1996
+      "rank": 1997
     },
     {
       "name": "thebiggestbound",
@@ -90961,7 +90974,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1997
+      "rank": 1998
     },
     {
       "name": "ArcherOfDarkness",
@@ -90974,7 +90987,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1998
+      "rank": 1999
     },
     {
       "name": "Scopop",
@@ -90984,19 +90997,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1999
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -91562,6 +91562,19 @@
       "rank": 2043
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2044
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -91572,7 +91585,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2044
+      "rank": 2045
     },
     {
       "name": "FrankPE",
@@ -91585,7 +91598,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2045
+      "rank": 2046
     },
     {
       "name": "BEEENY",
@@ -91598,7 +91611,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2046
+      "rank": 2047
     },
     {
       "name": "thebiggestbound",
@@ -91611,7 +91624,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2047
+      "rank": 2048
     },
     {
       "name": "ArcherOfDarkness",
@@ -91624,7 +91637,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2048
+      "rank": 2049
     },
     {
       "name": "Scopop",
@@ -91634,19 +91647,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2049
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -92212,6 +92212,19 @@
       "rank": 2093
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2094
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -92222,7 +92235,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2094
+      "rank": 2095
     },
     {
       "name": "FrankPE",
@@ -92235,7 +92248,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2095
+      "rank": 2096
     },
     {
       "name": "BEEENY",
@@ -92248,7 +92261,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2096
+      "rank": 2097
     },
     {
       "name": "thebiggestbound",
@@ -92261,7 +92274,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2097
+      "rank": 2098
     },
     {
       "name": "ArcherOfDarkness",
@@ -92274,7 +92287,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2098
+      "rank": 2099
     },
     {
       "name": "Scopop",
@@ -92284,19 +92297,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2099
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -92862,6 +92862,19 @@
       "rank": 2143
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2144
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -92872,7 +92885,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2144
+      "rank": 2145
     },
     {
       "name": "FrankPE",
@@ -92885,7 +92898,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2145
+      "rank": 2146
     },
     {
       "name": "BEEENY",
@@ -92898,7 +92911,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2146
+      "rank": 2147
     },
     {
       "name": "thebiggestbound",
@@ -92911,7 +92924,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2147
+      "rank": 2148
     },
     {
       "name": "ArcherOfDarkness",
@@ -92924,7 +92937,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2148
+      "rank": 2149
     },
     {
       "name": "Scopop",
@@ -92934,19 +92947,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2149
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -93512,6 +93512,19 @@
       "rank": 2193
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2194
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -93522,7 +93535,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2194
+      "rank": 2195
     },
     {
       "name": "FrankPE",
@@ -93535,7 +93548,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2195
+      "rank": 2196
     },
     {
       "name": "BEEENY",
@@ -93548,7 +93561,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2196
+      "rank": 2197
     },
     {
       "name": "thebiggestbound",
@@ -93561,7 +93574,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2197
+      "rank": 2198
     },
     {
       "name": "ArcherOfDarkness",
@@ -93574,7 +93587,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2198
+      "rank": 2199
     },
     {
       "name": "Scopop",
@@ -93584,19 +93597,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2199
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -94162,6 +94162,19 @@
       "rank": 2243
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2244
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -94172,7 +94185,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2244
+      "rank": 2245
     },
     {
       "name": "FrankPE",
@@ -94185,7 +94198,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2245
+      "rank": 2246
     },
     {
       "name": "BEEENY",
@@ -94198,7 +94211,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2246
+      "rank": 2247
     },
     {
       "name": "thebiggestbound",
@@ -94211,7 +94224,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2247
+      "rank": 2248
     },
     {
       "name": "ArcherOfDarkness",
@@ -94224,7 +94237,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2248
+      "rank": 2249
     },
     {
       "name": "Scopop",
@@ -94234,19 +94247,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2249
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -94812,6 +94812,19 @@
       "rank": 2293
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2294
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -94822,7 +94835,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2294
+      "rank": 2295
     },
     {
       "name": "FrankPE",
@@ -94835,7 +94848,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2295
+      "rank": 2296
     },
     {
       "name": "BEEENY",
@@ -94848,7 +94861,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2296
+      "rank": 2297
     },
     {
       "name": "thebiggestbound",
@@ -94861,7 +94874,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2297
+      "rank": 2298
     },
     {
       "name": "ArcherOfDarkness",
@@ -94874,7 +94887,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2298
+      "rank": 2299
     },
     {
       "name": "Scopop",
@@ -94884,19 +94897,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2299
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -95462,6 +95462,19 @@
       "rank": 2343
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2344
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -95472,7 +95485,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2344
+      "rank": 2345
     },
     {
       "name": "FrankPE",
@@ -95485,7 +95498,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2345
+      "rank": 2346
     },
     {
       "name": "BEEENY",
@@ -95498,7 +95511,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2346
+      "rank": 2347
     },
     {
       "name": "thebiggestbound",
@@ -95511,7 +95524,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2347
+      "rank": 2348
     },
     {
       "name": "ArcherOfDarkness",
@@ -95524,7 +95537,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2348
+      "rank": 2349
     },
     {
       "name": "Scopop",
@@ -95534,19 +95547,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2349
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -96112,6 +96112,19 @@
       "rank": 2393
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2394
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -96122,7 +96135,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2394
+      "rank": 2395
     },
     {
       "name": "FrankPE",
@@ -96135,7 +96148,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2395
+      "rank": 2396
     },
     {
       "name": "BEEENY",
@@ -96148,7 +96161,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2396
+      "rank": 2397
     },
     {
       "name": "thebiggestbound",
@@ -96161,7 +96174,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2397
+      "rank": 2398
     },
     {
       "name": "ArcherOfDarkness",
@@ -96174,7 +96187,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2398
+      "rank": 2399
     },
     {
       "name": "Scopop",
@@ -96184,19 +96197,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2399
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -96762,6 +96762,19 @@
       "rank": 2443
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2444
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -96772,7 +96785,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2444
+      "rank": 2445
     },
     {
       "name": "FrankPE",
@@ -96785,7 +96798,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2445
+      "rank": 2446
     },
     {
       "name": "BEEENY",
@@ -96798,7 +96811,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2446
+      "rank": 2447
     },
     {
       "name": "thebiggestbound",
@@ -96811,7 +96824,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2447
+      "rank": 2448
     },
     {
       "name": "ArcherOfDarkness",
@@ -96824,7 +96837,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2448
+      "rank": 2449
     },
     {
       "name": "Scopop",
@@ -96834,19 +96847,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2449
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
@@ -97412,6 +97412,19 @@
       "rank": 2493
     },
     {
+      "name": "MythicPro",
+      "dps": 606,
+      "burst": 473,
+      "ehp": 9175,
+      "score": 1008.31,
+      "tank": "S",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2494
+    },
+    {
       "name": "BIeed",
       "dps": 592,
       "burst": 491,
@@ -97422,7 +97435,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2494
+      "rank": 2495
     },
     {
       "name": "FrankPE",
@@ -97435,7 +97448,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2495
+      "rank": 2496
     },
     {
       "name": "BEEENY",
@@ -97448,7 +97461,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2496
+      "rank": 2497
     },
     {
       "name": "thebiggestbound",
@@ -97461,7 +97474,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2497
+      "rank": 2498
     },
     {
       "name": "ArcherOfDarkness",
@@ -97474,7 +97487,7 @@
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2498
+      "rank": 2499
     },
     {
       "name": "Scopop",
@@ -97484,19 +97497,6 @@
       "score": 1007.63,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "S",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2499
-    },
-    {
-      "name": "pooppoop787",
-      "dps": 562,
-      "burst": 523,
-      "ehp": 8833,
-      "score": 1007.61,
-      "tank": "S",
-      "hybrid": "SS",
       "dpst": "S",
       "overall": "SS",
       "cls": "archer",
