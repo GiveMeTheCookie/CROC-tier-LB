@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-04T07:49:01.388Z",
+  "fetchedAt": "2026-12-04T20:40:26.449Z",
   "rows": [
     {
       "name": "KnightOfFaith",
@@ -65289,6 +65289,19 @@
       "rank": 22
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 23
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -65299,7 +65312,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 23
+      "rank": 24
     },
     {
       "name": "Paozzh",
@@ -65312,7 +65325,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 24
+      "rank": 25
     },
     {
       "name": "Veliona3",
@@ -65322,19 +65335,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 25
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -65939,6 +65939,19 @@
       "rank": 72
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 73
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -65949,7 +65962,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 73
+      "rank": 74
     },
     {
       "name": "Paozzh",
@@ -65962,7 +65975,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 74
+      "rank": 75
     },
     {
       "name": "Veliona3",
@@ -65972,19 +65985,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 75
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -66589,6 +66589,19 @@
       "rank": 122
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 123
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -66599,7 +66612,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 123
+      "rank": 124
     },
     {
       "name": "Paozzh",
@@ -66612,7 +66625,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 124
+      "rank": 125
     },
     {
       "name": "Veliona3",
@@ -66622,19 +66635,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 125
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -67239,6 +67239,19 @@
       "rank": 172
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 173
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -67249,7 +67262,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 173
+      "rank": 174
     },
     {
       "name": "Paozzh",
@@ -67262,7 +67275,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 174
+      "rank": 175
     },
     {
       "name": "Veliona3",
@@ -67272,19 +67285,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 175
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -67889,6 +67889,19 @@
       "rank": 222
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 223
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -67899,7 +67912,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 223
+      "rank": 224
     },
     {
       "name": "Paozzh",
@@ -67912,7 +67925,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 224
+      "rank": 225
     },
     {
       "name": "Veliona3",
@@ -67922,19 +67935,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 225
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -68539,6 +68539,19 @@
       "rank": 272
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 273
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -68549,7 +68562,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 273
+      "rank": 274
     },
     {
       "name": "Paozzh",
@@ -68562,7 +68575,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 274
+      "rank": 275
     },
     {
       "name": "Veliona3",
@@ -68572,19 +68585,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 275
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -69189,6 +69189,19 @@
       "rank": 322
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 323
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -69199,7 +69212,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 323
+      "rank": 324
     },
     {
       "name": "Paozzh",
@@ -69212,7 +69225,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 324
+      "rank": 325
     },
     {
       "name": "Veliona3",
@@ -69222,19 +69235,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 325
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -69839,6 +69839,19 @@
       "rank": 372
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 373
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -69849,7 +69862,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 373
+      "rank": 374
     },
     {
       "name": "Paozzh",
@@ -69862,7 +69875,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 374
+      "rank": 375
     },
     {
       "name": "Veliona3",
@@ -69872,19 +69885,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 375
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -70489,6 +70489,19 @@
       "rank": 422
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 423
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -70499,7 +70512,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 423
+      "rank": 424
     },
     {
       "name": "Paozzh",
@@ -70512,7 +70525,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 424
+      "rank": 425
     },
     {
       "name": "Veliona3",
@@ -70522,19 +70535,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 425
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -71139,6 +71139,19 @@
       "rank": 472
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 473
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -71149,7 +71162,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 473
+      "rank": 474
     },
     {
       "name": "Paozzh",
@@ -71162,7 +71175,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 474
+      "rank": 475
     },
     {
       "name": "Veliona3",
@@ -71172,19 +71185,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 475
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -71789,6 +71789,19 @@
       "rank": 522
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 523
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -71799,7 +71812,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 523
+      "rank": 524
     },
     {
       "name": "Paozzh",
@@ -71812,7 +71825,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 524
+      "rank": 525
     },
     {
       "name": "Veliona3",
@@ -71822,19 +71835,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 525
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -72439,6 +72439,19 @@
       "rank": 572
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 573
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -72449,7 +72462,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 573
+      "rank": 574
     },
     {
       "name": "Paozzh",
@@ -72462,7 +72475,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 574
+      "rank": 575
     },
     {
       "name": "Veliona3",
@@ -72472,19 +72485,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 575
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -73089,6 +73089,19 @@
       "rank": 622
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 623
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -73099,7 +73112,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 623
+      "rank": 624
     },
     {
       "name": "Paozzh",
@@ -73112,7 +73125,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 624
+      "rank": 625
     },
     {
       "name": "Veliona3",
@@ -73122,19 +73135,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 625
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -73739,6 +73739,19 @@
       "rank": 672
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 673
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -73749,7 +73762,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 673
+      "rank": 674
     },
     {
       "name": "Paozzh",
@@ -73762,7 +73775,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 674
+      "rank": 675
     },
     {
       "name": "Veliona3",
@@ -73772,19 +73785,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 675
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -74389,6 +74389,19 @@
       "rank": 722
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 723
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -74399,7 +74412,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 723
+      "rank": 724
     },
     {
       "name": "Paozzh",
@@ -74412,7 +74425,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 724
+      "rank": 725
     },
     {
       "name": "Veliona3",
@@ -74422,19 +74435,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 725
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -75039,6 +75039,19 @@
       "rank": 772
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 773
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -75049,7 +75062,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 773
+      "rank": 774
     },
     {
       "name": "Paozzh",
@@ -75062,7 +75075,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 774
+      "rank": 775
     },
     {
       "name": "Veliona3",
@@ -75072,19 +75085,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 775
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -75689,6 +75689,19 @@
       "rank": 822
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 823
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -75699,7 +75712,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 823
+      "rank": 824
     },
     {
       "name": "Paozzh",
@@ -75712,7 +75725,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 824
+      "rank": 825
     },
     {
       "name": "Veliona3",
@@ -75722,19 +75735,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 825
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -76339,6 +76339,19 @@
       "rank": 872
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 873
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -76349,7 +76362,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 873
+      "rank": 874
     },
     {
       "name": "Paozzh",
@@ -76362,7 +76375,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 874
+      "rank": 875
     },
     {
       "name": "Veliona3",
@@ -76372,19 +76385,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 875
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -76989,6 +76989,19 @@
       "rank": 922
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 923
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -76999,7 +77012,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 923
+      "rank": 924
     },
     {
       "name": "Paozzh",
@@ -77012,7 +77025,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 924
+      "rank": 925
     },
     {
       "name": "Veliona3",
@@ -77022,19 +77035,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 925
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -77639,6 +77639,19 @@
       "rank": 972
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 973
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -77649,7 +77662,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 973
+      "rank": 974
     },
     {
       "name": "Paozzh",
@@ -77662,7 +77675,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 974
+      "rank": 975
     },
     {
       "name": "Veliona3",
@@ -77672,19 +77685,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 975
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -78289,6 +78289,19 @@
       "rank": 1022
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1023
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -78299,7 +78312,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1023
+      "rank": 1024
     },
     {
       "name": "Paozzh",
@@ -78312,7 +78325,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1024
+      "rank": 1025
     },
     {
       "name": "Veliona3",
@@ -78322,19 +78335,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1025
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -78939,6 +78939,19 @@
       "rank": 1072
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1073
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -78949,7 +78962,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1073
+      "rank": 1074
     },
     {
       "name": "Paozzh",
@@ -78962,7 +78975,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1074
+      "rank": 1075
     },
     {
       "name": "Veliona3",
@@ -78972,19 +78985,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1075
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -79589,6 +79589,19 @@
       "rank": 1122
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1123
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -79599,7 +79612,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1123
+      "rank": 1124
     },
     {
       "name": "Paozzh",
@@ -79612,7 +79625,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1124
+      "rank": 1125
     },
     {
       "name": "Veliona3",
@@ -79622,19 +79635,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1125
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -80239,6 +80239,19 @@
       "rank": 1172
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1173
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -80249,7 +80262,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1173
+      "rank": 1174
     },
     {
       "name": "Paozzh",
@@ -80262,7 +80275,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1174
+      "rank": 1175
     },
     {
       "name": "Veliona3",
@@ -80272,19 +80285,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1175
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -80889,6 +80889,19 @@
       "rank": 1222
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1223
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -80899,7 +80912,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1223
+      "rank": 1224
     },
     {
       "name": "Paozzh",
@@ -80912,7 +80925,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1224
+      "rank": 1225
     },
     {
       "name": "Veliona3",
@@ -80922,19 +80935,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1225
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -81539,6 +81539,19 @@
       "rank": 1272
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1273
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -81549,7 +81562,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1273
+      "rank": 1274
     },
     {
       "name": "Paozzh",
@@ -81562,7 +81575,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1274
+      "rank": 1275
     },
     {
       "name": "Veliona3",
@@ -81572,19 +81585,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1275
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -82189,6 +82189,19 @@
       "rank": 1322
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1323
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -82199,7 +82212,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1323
+      "rank": 1324
     },
     {
       "name": "Paozzh",
@@ -82212,7 +82225,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1324
+      "rank": 1325
     },
     {
       "name": "Veliona3",
@@ -82222,19 +82235,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1325
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -82839,6 +82839,19 @@
       "rank": 1372
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1373
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -82849,7 +82862,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1373
+      "rank": 1374
     },
     {
       "name": "Paozzh",
@@ -82862,7 +82875,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1374
+      "rank": 1375
     },
     {
       "name": "Veliona3",
@@ -82872,19 +82885,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1375
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -83489,6 +83489,19 @@
       "rank": 1422
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1423
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -83499,7 +83512,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1423
+      "rank": 1424
     },
     {
       "name": "Paozzh",
@@ -83512,7 +83525,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1424
+      "rank": 1425
     },
     {
       "name": "Veliona3",
@@ -83522,19 +83535,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1425
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -84139,6 +84139,19 @@
       "rank": 1472
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1473
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -84149,7 +84162,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1473
+      "rank": 1474
     },
     {
       "name": "Paozzh",
@@ -84162,7 +84175,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1474
+      "rank": 1475
     },
     {
       "name": "Veliona3",
@@ -84172,19 +84185,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1475
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -84789,6 +84789,19 @@
       "rank": 1522
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1523
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -84799,7 +84812,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1523
+      "rank": 1524
     },
     {
       "name": "Paozzh",
@@ -84812,7 +84825,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1524
+      "rank": 1525
     },
     {
       "name": "Veliona3",
@@ -84822,19 +84835,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1525
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -85439,6 +85439,19 @@
       "rank": 1572
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1573
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -85449,7 +85462,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1573
+      "rank": 1574
     },
     {
       "name": "Paozzh",
@@ -85462,7 +85475,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1574
+      "rank": 1575
     },
     {
       "name": "Veliona3",
@@ -85472,19 +85485,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1575
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -86089,6 +86089,19 @@
       "rank": 1622
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1623
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -86099,7 +86112,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1623
+      "rank": 1624
     },
     {
       "name": "Paozzh",
@@ -86112,7 +86125,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1624
+      "rank": 1625
     },
     {
       "name": "Veliona3",
@@ -86122,19 +86135,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1625
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -86739,6 +86739,19 @@
       "rank": 1672
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1673
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -86749,7 +86762,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1673
+      "rank": 1674
     },
     {
       "name": "Paozzh",
@@ -86762,7 +86775,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1674
+      "rank": 1675
     },
     {
       "name": "Veliona3",
@@ -86772,19 +86785,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1675
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -87389,6 +87389,19 @@
       "rank": 1722
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1723
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -87399,7 +87412,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1723
+      "rank": 1724
     },
     {
       "name": "Paozzh",
@@ -87412,7 +87425,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1724
+      "rank": 1725
     },
     {
       "name": "Veliona3",
@@ -87422,19 +87435,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1725
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -88039,6 +88039,19 @@
       "rank": 1772
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1773
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -88049,7 +88062,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1773
+      "rank": 1774
     },
     {
       "name": "Paozzh",
@@ -88062,7 +88075,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1774
+      "rank": 1775
     },
     {
       "name": "Veliona3",
@@ -88072,19 +88085,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1775
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -88689,6 +88689,19 @@
       "rank": 1822
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1823
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -88699,7 +88712,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1823
+      "rank": 1824
     },
     {
       "name": "Paozzh",
@@ -88712,7 +88725,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1824
+      "rank": 1825
     },
     {
       "name": "Veliona3",
@@ -88722,19 +88735,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1825
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -89339,6 +89339,19 @@
       "rank": 1872
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1873
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -89349,7 +89362,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1873
+      "rank": 1874
     },
     {
       "name": "Paozzh",
@@ -89362,7 +89375,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1874
+      "rank": 1875
     },
     {
       "name": "Veliona3",
@@ -89372,19 +89385,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1875
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -89989,6 +89989,19 @@
       "rank": 1922
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1923
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -89999,7 +90012,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1923
+      "rank": 1924
     },
     {
       "name": "Paozzh",
@@ -90012,7 +90025,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1924
+      "rank": 1925
     },
     {
       "name": "Veliona3",
@@ -90022,19 +90035,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1925
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -90639,6 +90639,19 @@
       "rank": 1972
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 1973
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -90649,7 +90662,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1973
+      "rank": 1974
     },
     {
       "name": "Paozzh",
@@ -90662,7 +90675,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 1974
+      "rank": 1975
     },
     {
       "name": "Veliona3",
@@ -90672,19 +90685,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 1975
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -91289,6 +91289,19 @@
       "rank": 2022
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2023
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -91299,7 +91312,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2023
+      "rank": 2024
     },
     {
       "name": "Paozzh",
@@ -91312,7 +91325,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2024
+      "rank": 2025
     },
     {
       "name": "Veliona3",
@@ -91322,19 +91335,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2025
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -91939,6 +91939,19 @@
       "rank": 2072
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2073
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -91949,7 +91962,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2073
+      "rank": 2074
     },
     {
       "name": "Paozzh",
@@ -91962,7 +91975,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2074
+      "rank": 2075
     },
     {
       "name": "Veliona3",
@@ -91972,19 +91985,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2075
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -92589,6 +92589,19 @@
       "rank": 2122
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2123
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -92599,7 +92612,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2123
+      "rank": 2124
     },
     {
       "name": "Paozzh",
@@ -92612,7 +92625,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2124
+      "rank": 2125
     },
     {
       "name": "Veliona3",
@@ -92622,19 +92635,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2125
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -93239,6 +93239,19 @@
       "rank": 2172
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2173
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -93249,7 +93262,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2173
+      "rank": 2174
     },
     {
       "name": "Paozzh",
@@ -93262,7 +93275,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2174
+      "rank": 2175
     },
     {
       "name": "Veliona3",
@@ -93272,19 +93285,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2175
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -93889,6 +93889,19 @@
       "rank": 2222
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2223
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -93899,7 +93912,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2223
+      "rank": 2224
     },
     {
       "name": "Paozzh",
@@ -93912,7 +93925,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2224
+      "rank": 2225
     },
     {
       "name": "Veliona3",
@@ -93922,19 +93935,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2225
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -94539,6 +94539,19 @@
       "rank": 2272
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2273
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -94549,7 +94562,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2273
+      "rank": 2274
     },
     {
       "name": "Paozzh",
@@ -94562,7 +94575,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2274
+      "rank": 2275
     },
     {
       "name": "Veliona3",
@@ -94572,19 +94585,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2275
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -95189,6 +95189,19 @@
       "rank": 2322
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2323
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -95199,7 +95212,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2323
+      "rank": 2324
     },
     {
       "name": "Paozzh",
@@ -95212,7 +95225,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2324
+      "rank": 2325
     },
     {
       "name": "Veliona3",
@@ -95222,19 +95235,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2325
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -95839,6 +95839,19 @@
       "rank": 2372
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2373
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -95849,7 +95862,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2373
+      "rank": 2374
     },
     {
       "name": "Paozzh",
@@ -95862,7 +95875,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2374
+      "rank": 2375
     },
     {
       "name": "Veliona3",
@@ -95872,19 +95885,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2375
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -96489,6 +96489,19 @@
       "rank": 2422
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2423
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -96499,7 +96512,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2423
+      "rank": 2424
     },
     {
       "name": "Paozzh",
@@ -96512,7 +96525,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2424
+      "rank": 2425
     },
     {
       "name": "Veliona3",
@@ -96522,19 +96535,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2425
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
@@ -97139,6 +97139,19 @@
       "rank": 2472
     },
     {
+      "name": "Mecanico",
+      "dps": 582,
+      "burst": 484,
+      "ehp": 9766,
+      "score": 1010.04,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SS",
+      "cls": "archer",
+      "rank": 2473
+    },
+    {
       "name": "epexs",
       "dps": 611,
       "burst": 508,
@@ -97149,7 +97162,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2473
+      "rank": 2474
     },
     {
       "name": "Paozzh",
@@ -97162,7 +97175,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
-      "rank": 2474
+      "rank": 2475
     },
     {
       "name": "Veliona3",
@@ -97172,19 +97185,6 @@
       "score": 1009.83,
       "tank": "S",
       "hybrid": "SSS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "archer",
-      "rank": 2475
-    },
-    {
-      "name": "Mecanico",
-      "dps": 570,
-      "burst": 493,
-      "ehp": 9713,
-      "score": 1009.68,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SS",
       "cls": "archer",
