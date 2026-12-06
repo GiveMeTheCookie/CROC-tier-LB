@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-06T07:01:44.855Z",
+  "fetchedAt": "2026-12-06T20:18:09.554Z",
   "rows": [
     {
       "name": "KnightOfFaith",
@@ -32594,6 +32594,19 @@
       "rank": 7
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 8
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -32604,7 +32617,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "shutiao",
@@ -32614,19 +32627,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 9
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -33244,6 +33244,19 @@
       "rank": 57
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 58
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -33254,7 +33267,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 58
+      "rank": 59
     },
     {
       "name": "shutiao",
@@ -33264,19 +33277,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 59
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -33894,6 +33894,19 @@
       "rank": 107
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 108
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -33904,7 +33917,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 108
+      "rank": 109
     },
     {
       "name": "shutiao",
@@ -33914,19 +33927,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 109
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -34544,6 +34544,19 @@
       "rank": 157
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 158
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -34554,7 +34567,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 158
+      "rank": 159
     },
     {
       "name": "shutiao",
@@ -34564,19 +34577,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 159
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -35194,6 +35194,19 @@
       "rank": 207
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 208
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -35204,7 +35217,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 208
+      "rank": 209
     },
     {
       "name": "shutiao",
@@ -35214,19 +35227,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 209
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -35844,6 +35844,19 @@
       "rank": 257
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 258
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -35854,7 +35867,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 258
+      "rank": 259
     },
     {
       "name": "shutiao",
@@ -35864,19 +35877,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 259
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -36494,6 +36494,19 @@
       "rank": 307
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 308
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -36504,7 +36517,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 308
+      "rank": 309
     },
     {
       "name": "shutiao",
@@ -36514,19 +36527,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 309
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -37144,6 +37144,19 @@
       "rank": 357
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 358
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -37154,7 +37167,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 358
+      "rank": 359
     },
     {
       "name": "shutiao",
@@ -37164,19 +37177,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 359
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -37794,6 +37794,19 @@
       "rank": 407
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 408
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -37804,7 +37817,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 408
+      "rank": 409
     },
     {
       "name": "shutiao",
@@ -37814,19 +37827,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 409
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -38444,6 +38444,19 @@
       "rank": 457
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 458
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -38454,7 +38467,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 458
+      "rank": 459
     },
     {
       "name": "shutiao",
@@ -38464,19 +38477,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 459
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -39094,6 +39094,19 @@
       "rank": 507
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 508
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -39104,7 +39117,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 508
+      "rank": 509
     },
     {
       "name": "shutiao",
@@ -39114,19 +39127,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 509
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -39744,6 +39744,19 @@
       "rank": 557
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 558
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -39754,7 +39767,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 558
+      "rank": 559
     },
     {
       "name": "shutiao",
@@ -39764,19 +39777,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 559
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -40394,6 +40394,19 @@
       "rank": 607
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 608
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -40404,7 +40417,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 608
+      "rank": 609
     },
     {
       "name": "shutiao",
@@ -40414,19 +40427,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 609
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -41044,6 +41044,19 @@
       "rank": 657
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 658
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -41054,7 +41067,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 658
+      "rank": 659
     },
     {
       "name": "shutiao",
@@ -41064,19 +41077,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 659
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -41694,6 +41694,19 @@
       "rank": 707
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 708
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -41704,7 +41717,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 708
+      "rank": 709
     },
     {
       "name": "shutiao",
@@ -41714,19 +41727,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 709
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -42344,6 +42344,19 @@
       "rank": 757
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 758
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -42354,7 +42367,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 758
+      "rank": 759
     },
     {
       "name": "shutiao",
@@ -42364,19 +42377,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 759
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -42994,6 +42994,19 @@
       "rank": 807
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 808
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -43004,7 +43017,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 808
+      "rank": 809
     },
     {
       "name": "shutiao",
@@ -43014,19 +43027,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 809
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -43644,6 +43644,19 @@
       "rank": 857
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 858
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -43654,7 +43667,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 858
+      "rank": 859
     },
     {
       "name": "shutiao",
@@ -43664,19 +43677,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 859
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -44294,6 +44294,19 @@
       "rank": 907
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 908
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -44304,7 +44317,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 908
+      "rank": 909
     },
     {
       "name": "shutiao",
@@ -44314,19 +44327,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 909
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -44944,6 +44944,19 @@
       "rank": 957
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 958
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -44954,7 +44967,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 958
+      "rank": 959
     },
     {
       "name": "shutiao",
@@ -44964,19 +44977,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 959
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -45594,6 +45594,19 @@
       "rank": 1007
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1008
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -45604,7 +45617,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1008
+      "rank": 1009
     },
     {
       "name": "shutiao",
@@ -45614,19 +45627,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1009
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -46244,6 +46244,19 @@
       "rank": 1057
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1058
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -46254,7 +46267,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1058
+      "rank": 1059
     },
     {
       "name": "shutiao",
@@ -46264,19 +46277,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1059
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -46894,6 +46894,19 @@
       "rank": 1107
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1108
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -46904,7 +46917,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1108
+      "rank": 1109
     },
     {
       "name": "shutiao",
@@ -46914,19 +46927,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1109
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -47544,6 +47544,19 @@
       "rank": 1157
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1158
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -47554,7 +47567,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1158
+      "rank": 1159
     },
     {
       "name": "shutiao",
@@ -47564,19 +47577,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1159
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -48194,6 +48194,19 @@
       "rank": 1207
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1208
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -48204,7 +48217,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1208
+      "rank": 1209
     },
     {
       "name": "shutiao",
@@ -48214,19 +48227,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1209
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -48844,6 +48844,19 @@
       "rank": 1257
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1258
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -48854,7 +48867,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1258
+      "rank": 1259
     },
     {
       "name": "shutiao",
@@ -48864,19 +48877,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1259
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -49494,6 +49494,19 @@
       "rank": 1307
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1308
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -49504,7 +49517,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1308
+      "rank": 1309
     },
     {
       "name": "shutiao",
@@ -49514,19 +49527,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1309
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -50144,6 +50144,19 @@
       "rank": 1357
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1358
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -50154,7 +50167,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1358
+      "rank": 1359
     },
     {
       "name": "shutiao",
@@ -50164,19 +50177,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1359
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -50794,6 +50794,19 @@
       "rank": 1407
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1408
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -50804,7 +50817,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1408
+      "rank": 1409
     },
     {
       "name": "shutiao",
@@ -50814,19 +50827,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1409
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -51444,6 +51444,19 @@
       "rank": 1457
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1458
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -51454,7 +51467,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1458
+      "rank": 1459
     },
     {
       "name": "shutiao",
@@ -51464,19 +51477,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1459
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -52094,6 +52094,19 @@
       "rank": 1507
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1508
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -52104,7 +52117,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1508
+      "rank": 1509
     },
     {
       "name": "shutiao",
@@ -52114,19 +52127,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1509
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -52744,6 +52744,19 @@
       "rank": 1557
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1558
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -52754,7 +52767,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1558
+      "rank": 1559
     },
     {
       "name": "shutiao",
@@ -52764,19 +52777,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1559
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -53394,6 +53394,19 @@
       "rank": 1607
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1608
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -53404,7 +53417,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1608
+      "rank": 1609
     },
     {
       "name": "shutiao",
@@ -53414,19 +53427,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1609
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -54044,6 +54044,19 @@
       "rank": 1657
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1658
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -54054,7 +54067,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1658
+      "rank": 1659
     },
     {
       "name": "shutiao",
@@ -54064,19 +54077,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1659
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -54694,6 +54694,19 @@
       "rank": 1707
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1708
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -54704,7 +54717,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1708
+      "rank": 1709
     },
     {
       "name": "shutiao",
@@ -54714,19 +54727,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1709
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -55344,6 +55344,19 @@
       "rank": 1757
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1758
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -55354,7 +55367,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1758
+      "rank": 1759
     },
     {
       "name": "shutiao",
@@ -55364,19 +55377,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1759
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -55994,6 +55994,19 @@
       "rank": 1807
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1808
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -56004,7 +56017,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1808
+      "rank": 1809
     },
     {
       "name": "shutiao",
@@ -56014,19 +56027,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1809
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -56644,6 +56644,19 @@
       "rank": 1857
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1858
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -56654,7 +56667,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1858
+      "rank": 1859
     },
     {
       "name": "shutiao",
@@ -56664,19 +56677,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1859
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -57294,6 +57294,19 @@
       "rank": 1907
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1908
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -57304,7 +57317,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1908
+      "rank": 1909
     },
     {
       "name": "shutiao",
@@ -57314,19 +57327,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1909
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -57944,6 +57944,19 @@
       "rank": 1957
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1958
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -57954,7 +57967,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 1958
+      "rank": 1959
     },
     {
       "name": "shutiao",
@@ -57964,19 +57977,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1959
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -58594,6 +58594,19 @@
       "rank": 2007
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2008
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -58604,7 +58617,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 2008
+      "rank": 2009
     },
     {
       "name": "shutiao",
@@ -58614,19 +58627,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2009
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -59244,6 +59244,19 @@
       "rank": 2057
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2058
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -59254,7 +59267,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 2058
+      "rank": 2059
     },
     {
       "name": "shutiao",
@@ -59264,19 +59277,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2059
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -59894,6 +59894,19 @@
       "rank": 2107
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2108
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -59904,7 +59917,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 2108
+      "rank": 2109
     },
     {
       "name": "shutiao",
@@ -59914,19 +59927,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2109
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -60544,6 +60544,19 @@
       "rank": 2157
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2158
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -60554,7 +60567,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 2158
+      "rank": 2159
     },
     {
       "name": "shutiao",
@@ -60564,19 +60577,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2159
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -61194,6 +61194,19 @@
       "rank": 2207
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2208
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -61204,7 +61217,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 2208
+      "rank": 2209
     },
     {
       "name": "shutiao",
@@ -61214,19 +61227,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2209
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -61844,6 +61844,19 @@
       "rank": 2257
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2258
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -61854,7 +61867,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 2258
+      "rank": 2259
     },
     {
       "name": "shutiao",
@@ -61864,19 +61877,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2259
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -62494,6 +62494,19 @@
       "rank": 2307
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2308
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -62504,7 +62517,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 2308
+      "rank": 2309
     },
     {
       "name": "shutiao",
@@ -62514,19 +62527,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2309
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -63144,6 +63144,19 @@
       "rank": 2357
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2358
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -63154,7 +63167,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 2358
+      "rank": 2359
     },
     {
       "name": "shutiao",
@@ -63164,19 +63177,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2359
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -63794,6 +63794,19 @@
       "rank": 2407
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2408
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -63804,7 +63817,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 2408
+      "rank": 2409
     },
     {
       "name": "shutiao",
@@ -63814,19 +63827,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2409
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -64444,6 +64444,19 @@
       "rank": 2457
     },
     {
+      "name": "killthevg",
+      "dps": 649,
+      "burst": 507,
+      "ehp": 9017,
+      "score": 1010.03,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2458
+    },
+    {
       "name": "ChillingK",
       "dps": 627,
       "burst": 500,
@@ -64454,7 +64467,7 @@
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
-      "rank": 2458
+      "rank": 2459
     },
     {
       "name": "shutiao",
@@ -64464,19 +64477,6 @@
       "score": 1009.59,
       "tank": "SS",
       "hybrid": "A+",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2459
-    },
-    {
-      "name": "killthevg",
-      "dps": 644,
-      "burst": 507,
-      "ehp": 8949,
-      "score": 1009.3,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
