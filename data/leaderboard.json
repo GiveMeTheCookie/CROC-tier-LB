@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-05T20:17:23.660Z",
+  "fetchedAt": "2026-12-06T07:01:44.855Z",
   "rows": [
     {
       "name": "KnightOfFaith",
@@ -97602,7 +97602,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 8
     },
@@ -97940,7 +97940,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 34
     },
@@ -98252,7 +98252,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 58
     },
@@ -98590,7 +98590,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 84
     },
@@ -98902,7 +98902,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 108
     },
@@ -99240,7 +99240,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 134
     },
@@ -99552,7 +99552,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 158
     },
@@ -99890,7 +99890,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 184
     },
@@ -100202,7 +100202,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 208
     },
@@ -100540,7 +100540,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 234
     },
@@ -100852,7 +100852,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 258
     },
@@ -101190,7 +101190,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 284
     },
@@ -101502,7 +101502,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 308
     },
@@ -101840,7 +101840,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 334
     },
@@ -102152,7 +102152,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 358
     },
@@ -102490,7 +102490,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 384
     },
@@ -102802,7 +102802,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 408
     },
@@ -103140,7 +103140,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 434
     },
@@ -103452,7 +103452,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 458
     },
@@ -103790,7 +103790,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 484
     },
@@ -104102,7 +104102,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 508
     },
@@ -104440,7 +104440,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 534
     },
@@ -104752,7 +104752,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 558
     },
@@ -105090,7 +105090,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 584
     },
@@ -105402,7 +105402,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 608
     },
@@ -105740,7 +105740,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 634
     },
@@ -106052,7 +106052,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 658
     },
@@ -106390,7 +106390,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 684
     },
@@ -106702,7 +106702,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 708
     },
@@ -107040,7 +107040,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 734
     },
@@ -107352,7 +107352,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 758
     },
@@ -107690,7 +107690,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 784
     },
@@ -108002,7 +108002,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 808
     },
@@ -108340,7 +108340,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 834
     },
@@ -108652,7 +108652,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 858
     },
@@ -108990,7 +108990,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 884
     },
@@ -109302,7 +109302,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 908
     },
@@ -109640,7 +109640,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 934
     },
@@ -109952,7 +109952,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 958
     },
@@ -110290,7 +110290,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 984
     },
@@ -110602,7 +110602,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1008
     },
@@ -110940,7 +110940,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1034
     },
@@ -111252,7 +111252,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1058
     },
@@ -111590,7 +111590,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1084
     },
@@ -111902,7 +111902,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1108
     },
@@ -112240,7 +112240,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1134
     },
@@ -112552,7 +112552,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1158
     },
@@ -112890,7 +112890,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1184
     },
@@ -113202,7 +113202,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1208
     },
@@ -113540,7 +113540,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1234
     },
@@ -113852,7 +113852,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1258
     },
@@ -114190,7 +114190,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1284
     },
@@ -114502,7 +114502,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1308
     },
@@ -114840,7 +114840,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1334
     },
@@ -115152,7 +115152,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1358
     },
@@ -115490,7 +115490,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1384
     },
@@ -115802,7 +115802,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1408
     },
@@ -116140,7 +116140,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1434
     },
@@ -116452,7 +116452,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1458
     },
@@ -116790,7 +116790,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1484
     },
@@ -117102,7 +117102,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1508
     },
@@ -117440,7 +117440,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1534
     },
@@ -117752,7 +117752,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1558
     },
@@ -118090,7 +118090,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1584
     },
@@ -118402,7 +118402,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1608
     },
@@ -118740,7 +118740,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1634
     },
@@ -119052,7 +119052,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1658
     },
@@ -119390,7 +119390,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1684
     },
@@ -119702,7 +119702,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1708
     },
@@ -120040,7 +120040,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1734
     },
@@ -120352,7 +120352,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1758
     },
@@ -120690,7 +120690,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1784
     },
@@ -121002,7 +121002,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1808
     },
@@ -121340,7 +121340,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1834
     },
@@ -121652,7 +121652,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1858
     },
@@ -121990,7 +121990,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1884
     },
@@ -122302,7 +122302,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1908
     },
@@ -122640,7 +122640,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1934
     },
@@ -122952,7 +122952,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1958
     },
@@ -123290,7 +123290,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 1984
     },
@@ -123602,7 +123602,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2008
     },
@@ -123940,7 +123940,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 2034
     },
@@ -124252,7 +124252,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2058
     },
@@ -124590,7 +124590,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 2084
     },
@@ -124902,7 +124902,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2108
     },
@@ -125240,7 +125240,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 2134
     },
@@ -125552,7 +125552,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2158
     },
@@ -125890,7 +125890,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 2184
     },
@@ -126202,7 +126202,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2208
     },
@@ -126540,7 +126540,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 2234
     },
@@ -126852,7 +126852,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2258
     },
@@ -127190,7 +127190,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 2284
     },
@@ -127502,7 +127502,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2308
     },
@@ -127840,7 +127840,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 2334
     },
@@ -128152,7 +128152,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2358
     },
@@ -128490,7 +128490,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 2384
     },
@@ -128802,7 +128802,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2408
     },
@@ -129140,7 +129140,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 2434
     },
@@ -129452,7 +129452,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SSS",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2458
     },
@@ -129790,7 +129790,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "SS",
+      "overall": "S",
       "cls": "shaman",
       "rank": 2484
     },
