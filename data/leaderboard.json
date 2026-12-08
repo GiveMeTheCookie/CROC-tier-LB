@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-07T07:38:03.988Z",
+  "fetchedAt": "2026-12-08T01:47:16.815Z",
   "rows": [
     {
       "name": "KnightOfFaith",
@@ -32581,6 +32581,19 @@
       "rank": 6
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 7
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -32588,19 +32601,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 7
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -33231,6 +33231,19 @@
       "rank": 56
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 57
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -33238,19 +33251,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 57
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -33881,6 +33881,19 @@
       "rank": 106
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 107
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -33888,19 +33901,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 107
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -34531,6 +34531,19 @@
       "rank": 156
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 157
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -34538,19 +34551,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 157
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -35181,6 +35181,19 @@
       "rank": 206
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 207
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -35188,19 +35201,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 207
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -35831,6 +35831,19 @@
       "rank": 256
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 257
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -35838,19 +35851,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 257
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -36481,6 +36481,19 @@
       "rank": 306
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 307
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -36488,19 +36501,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 307
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -37131,6 +37131,19 @@
       "rank": 356
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 357
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -37138,19 +37151,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 357
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -37781,6 +37781,19 @@
       "rank": 406
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 407
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -37788,19 +37801,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 407
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -38431,6 +38431,19 @@
       "rank": 456
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 457
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -38438,19 +38451,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 457
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -39081,6 +39081,19 @@
       "rank": 506
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 507
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -39088,19 +39101,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 507
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -39731,6 +39731,19 @@
       "rank": 556
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 557
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -39738,19 +39751,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 557
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -40381,6 +40381,19 @@
       "rank": 606
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 607
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -40388,19 +40401,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 607
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -41031,6 +41031,19 @@
       "rank": 656
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 657
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -41038,19 +41051,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 657
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -41681,6 +41681,19 @@
       "rank": 706
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 707
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -41688,19 +41701,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 707
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -42331,6 +42331,19 @@
       "rank": 756
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 757
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -42338,19 +42351,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 757
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -42981,6 +42981,19 @@
       "rank": 806
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 807
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -42988,19 +43001,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 807
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -43631,6 +43631,19 @@
       "rank": 856
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 857
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -43638,19 +43651,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 857
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -44281,6 +44281,19 @@
       "rank": 906
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 907
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -44288,19 +44301,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 907
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -44931,6 +44931,19 @@
       "rank": 956
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 957
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -44938,19 +44951,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 957
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -45581,6 +45581,19 @@
       "rank": 1006
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1007
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -45588,19 +45601,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1007
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -46231,6 +46231,19 @@
       "rank": 1056
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1057
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -46238,19 +46251,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1057
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -46881,6 +46881,19 @@
       "rank": 1106
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1107
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -46888,19 +46901,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1107
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -47531,6 +47531,19 @@
       "rank": 1156
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1157
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -47538,19 +47551,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1157
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -48181,6 +48181,19 @@
       "rank": 1206
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1207
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -48188,19 +48201,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1207
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -48831,6 +48831,19 @@
       "rank": 1256
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1257
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -48838,19 +48851,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1257
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -49481,6 +49481,19 @@
       "rank": 1306
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1307
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -49488,19 +49501,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1307
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -50131,6 +50131,19 @@
       "rank": 1356
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1357
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -50138,19 +50151,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1357
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -50781,6 +50781,19 @@
       "rank": 1406
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1407
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -50788,19 +50801,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1407
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -51431,6 +51431,19 @@
       "rank": 1456
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1457
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -51438,19 +51451,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1457
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -52081,6 +52081,19 @@
       "rank": 1506
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1507
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -52088,19 +52101,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1507
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -52731,6 +52731,19 @@
       "rank": 1556
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1557
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -52738,19 +52751,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1557
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -53381,6 +53381,19 @@
       "rank": 1606
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1607
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -53388,19 +53401,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1607
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -54031,6 +54031,19 @@
       "rank": 1656
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1657
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -54038,19 +54051,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1657
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -54681,6 +54681,19 @@
       "rank": 1706
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1707
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -54688,19 +54701,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1707
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -55331,6 +55331,19 @@
       "rank": 1756
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1757
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -55338,19 +55351,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1757
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -55981,6 +55981,19 @@
       "rank": 1806
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1807
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -55988,19 +56001,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1807
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -56631,6 +56631,19 @@
       "rank": 1856
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1857
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -56638,19 +56651,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1857
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -57281,6 +57281,19 @@
       "rank": 1906
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1907
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -57288,19 +57301,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1907
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -57931,6 +57931,19 @@
       "rank": 1956
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 1957
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -57938,19 +57951,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 1957
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -58581,6 +58581,19 @@
       "rank": 2006
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2007
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -58588,19 +58601,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2007
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -59231,6 +59231,19 @@
       "rank": 2056
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2057
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -59238,19 +59251,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2057
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -59881,6 +59881,19 @@
       "rank": 2106
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2107
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -59888,19 +59901,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2107
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -60531,6 +60531,19 @@
       "rank": 2156
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2157
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -60538,19 +60551,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2157
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -61181,6 +61181,19 @@
       "rank": 2206
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2207
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -61188,19 +61201,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2207
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -61831,6 +61831,19 @@
       "rank": 2256
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2257
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -61838,19 +61851,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2257
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -62481,6 +62481,19 @@
       "rank": 2306
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2307
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -62488,19 +62501,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2307
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -63131,6 +63131,19 @@
       "rank": 2356
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2357
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -63138,19 +63151,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2357
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -63781,6 +63781,19 @@
       "rank": 2406
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2407
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -63788,19 +63801,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2407
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -64431,6 +64431,19 @@
       "rank": 2456
     },
     {
+      "name": "killthevg",
+      "dps": 640,
+      "burst": 512,
+      "ehp": 9069,
+      "score": 1010.05,
+      "tank": "SS",
+      "hybrid": "SS",
+      "dpst": "SS",
+      "overall": "SSS",
+      "cls": "mage",
+      "rank": 2457
+    },
+    {
       "name": "jumpstyl3",
       "dps": 625,
       "burst": 502,
@@ -64438,19 +64451,6 @@
       "score": 1010.03,
       "tank": "SS",
       "hybrid": "S",
-      "dpst": "SS",
-      "overall": "SSS",
-      "cls": "mage",
-      "rank": 2457
-    },
-    {
-      "name": "killthevg",
-      "dps": 649,
-      "burst": 507,
-      "ehp": 9017,
-      "score": 1010.03,
-      "tank": "SS",
-      "hybrid": "SS",
       "dpst": "SS",
       "overall": "SSS",
       "cls": "mage",
@@ -97602,7 +97602,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 8
     },
@@ -97940,7 +97940,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 34
     },
@@ -98252,7 +98252,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 58
     },
@@ -98590,7 +98590,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 84
     },
@@ -98902,7 +98902,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 108
     },
@@ -99240,7 +99240,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 134
     },
@@ -99552,7 +99552,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 158
     },
@@ -99890,7 +99890,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 184
     },
@@ -100202,7 +100202,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 208
     },
@@ -100540,7 +100540,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 234
     },
@@ -100852,7 +100852,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 258
     },
@@ -101190,7 +101190,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 284
     },
@@ -101502,7 +101502,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 308
     },
@@ -101840,7 +101840,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 334
     },
@@ -102152,7 +102152,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 358
     },
@@ -102490,7 +102490,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 384
     },
@@ -102802,7 +102802,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 408
     },
@@ -103140,7 +103140,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 434
     },
@@ -103452,7 +103452,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 458
     },
@@ -103790,7 +103790,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 484
     },
@@ -104102,7 +104102,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 508
     },
@@ -104440,7 +104440,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 534
     },
@@ -104752,7 +104752,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 558
     },
@@ -105090,7 +105090,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 584
     },
@@ -105402,7 +105402,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 608
     },
@@ -105740,7 +105740,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 634
     },
@@ -106052,7 +106052,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 658
     },
@@ -106390,7 +106390,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 684
     },
@@ -106702,7 +106702,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 708
     },
@@ -107040,7 +107040,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 734
     },
@@ -107352,7 +107352,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 758
     },
@@ -107690,7 +107690,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 784
     },
@@ -108002,7 +108002,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 808
     },
@@ -108340,7 +108340,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 834
     },
@@ -108652,7 +108652,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 858
     },
@@ -108990,7 +108990,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 884
     },
@@ -109302,7 +109302,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 908
     },
@@ -109640,7 +109640,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 934
     },
@@ -109952,7 +109952,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 958
     },
@@ -110290,7 +110290,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 984
     },
@@ -110602,7 +110602,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1008
     },
@@ -110940,7 +110940,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1034
     },
@@ -111252,7 +111252,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1058
     },
@@ -111590,7 +111590,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1084
     },
@@ -111902,7 +111902,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1108
     },
@@ -112240,7 +112240,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1134
     },
@@ -112552,7 +112552,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1158
     },
@@ -112890,7 +112890,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1184
     },
@@ -113202,7 +113202,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1208
     },
@@ -113540,7 +113540,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1234
     },
@@ -113852,7 +113852,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1258
     },
@@ -114190,7 +114190,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1284
     },
@@ -114502,7 +114502,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1308
     },
@@ -114840,7 +114840,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1334
     },
@@ -115152,7 +115152,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1358
     },
@@ -115490,7 +115490,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1384
     },
@@ -115802,7 +115802,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1408
     },
@@ -116140,7 +116140,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1434
     },
@@ -116452,7 +116452,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1458
     },
@@ -116790,7 +116790,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1484
     },
@@ -117102,7 +117102,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1508
     },
@@ -117440,7 +117440,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1534
     },
@@ -117752,7 +117752,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1558
     },
@@ -118090,7 +118090,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1584
     },
@@ -118402,7 +118402,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1608
     },
@@ -118740,7 +118740,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1634
     },
@@ -119052,7 +119052,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1658
     },
@@ -119390,7 +119390,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1684
     },
@@ -119702,7 +119702,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1708
     },
@@ -120040,7 +120040,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1734
     },
@@ -120352,7 +120352,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1758
     },
@@ -120690,7 +120690,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1784
     },
@@ -121002,7 +121002,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1808
     },
@@ -121340,7 +121340,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1834
     },
@@ -121652,7 +121652,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1858
     },
@@ -121990,7 +121990,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1884
     },
@@ -122302,7 +122302,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1908
     },
@@ -122640,7 +122640,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1934
     },
@@ -122952,7 +122952,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 1958
     },
@@ -123290,7 +123290,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 1984
     },
@@ -123602,7 +123602,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 2008
     },
@@ -123940,7 +123940,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2034
     },
@@ -124252,7 +124252,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 2058
     },
@@ -124590,7 +124590,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2084
     },
@@ -124902,7 +124902,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 2108
     },
@@ -125240,7 +125240,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2134
     },
@@ -125552,7 +125552,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 2158
     },
@@ -125890,7 +125890,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2184
     },
@@ -126202,7 +126202,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 2208
     },
@@ -126540,7 +126540,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2234
     },
@@ -126852,7 +126852,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 2258
     },
@@ -127190,7 +127190,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2284
     },
@@ -127502,7 +127502,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 2308
     },
@@ -127840,7 +127840,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2334
     },
@@ -128152,7 +128152,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 2358
     },
@@ -128490,7 +128490,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2384
     },
@@ -128802,7 +128802,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 2408
     },
@@ -129140,7 +129140,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2434
     },
@@ -129452,7 +129452,7 @@
       "tank": "SSS",
       "hybrid": "S",
       "dpst": "SS",
-      "overall": "SS",
+      "overall": "SSS",
       "cls": "shaman",
       "rank": 2458
     },
@@ -129790,7 +129790,7 @@
       "tank": "A+",
       "hybrid": "SSS",
       "dpst": "S",
-      "overall": "S",
+      "overall": "SS",
       "cls": "shaman",
       "rank": 2484
     },
