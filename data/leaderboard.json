@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-23T13:32:42.091Z",
+  "fetchedAt": "2026-12-23T22:50:24.390Z",
   "rows": [
     {
       "name": "KnightOfFaith",
@@ -65003,6 +65003,19 @@
       "rank": 2500
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -65013,7 +65026,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "Chromosphere",
@@ -65022,19 +65035,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 2
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -65049,7 +65049,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 4
@@ -65569,7 +65569,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 44
@@ -65595,7 +65595,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 46
@@ -65608,7 +65608,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 47
@@ -65621,7 +65621,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 48
@@ -65653,6 +65653,19 @@
       "rank": 50
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 51
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -65663,7 +65676,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 51
+      "rank": 52
     },
     {
       "name": "Chromosphere",
@@ -65672,19 +65685,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 52
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -65699,7 +65699,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 54
@@ -66219,7 +66219,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 94
@@ -66245,7 +66245,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 96
@@ -66258,7 +66258,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 97
@@ -66271,7 +66271,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 98
@@ -66303,6 +66303,19 @@
       "rank": 100
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 101
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -66313,7 +66326,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 101
+      "rank": 102
     },
     {
       "name": "Chromosphere",
@@ -66322,19 +66335,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 102
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -66349,7 +66349,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 104
@@ -66869,7 +66869,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 144
@@ -66895,7 +66895,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 146
@@ -66908,7 +66908,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 147
@@ -66921,7 +66921,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 148
@@ -66953,6 +66953,19 @@
       "rank": 150
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 151
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -66963,7 +66976,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 151
+      "rank": 152
     },
     {
       "name": "Chromosphere",
@@ -66972,19 +66985,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 152
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -66999,7 +66999,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 154
@@ -67519,7 +67519,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 194
@@ -67545,7 +67545,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 196
@@ -67558,7 +67558,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 197
@@ -67571,7 +67571,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 198
@@ -67603,6 +67603,19 @@
       "rank": 200
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 201
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -67613,7 +67626,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 201
+      "rank": 202
     },
     {
       "name": "Chromosphere",
@@ -67622,19 +67635,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 202
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -67649,7 +67649,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 204
@@ -68169,7 +68169,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 244
@@ -68195,7 +68195,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 246
@@ -68208,7 +68208,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 247
@@ -68221,7 +68221,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 248
@@ -68253,6 +68253,19 @@
       "rank": 250
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 251
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -68263,7 +68276,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 251
+      "rank": 252
     },
     {
       "name": "Chromosphere",
@@ -68272,19 +68285,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 252
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -68299,7 +68299,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 254
@@ -68819,7 +68819,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 294
@@ -68845,7 +68845,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 296
@@ -68858,7 +68858,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 297
@@ -68871,7 +68871,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 298
@@ -68903,6 +68903,19 @@
       "rank": 300
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 301
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -68913,7 +68926,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 301
+      "rank": 302
     },
     {
       "name": "Chromosphere",
@@ -68922,19 +68935,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 302
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -68949,7 +68949,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 304
@@ -69469,7 +69469,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 344
@@ -69495,7 +69495,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 346
@@ -69508,7 +69508,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 347
@@ -69521,7 +69521,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 348
@@ -69553,6 +69553,19 @@
       "rank": 350
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 351
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -69563,7 +69576,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 351
+      "rank": 352
     },
     {
       "name": "Chromosphere",
@@ -69572,19 +69585,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 352
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -69599,7 +69599,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 354
@@ -70119,7 +70119,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 394
@@ -70145,7 +70145,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 396
@@ -70158,7 +70158,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 397
@@ -70171,7 +70171,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 398
@@ -70203,6 +70203,19 @@
       "rank": 400
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 401
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -70213,7 +70226,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 401
+      "rank": 402
     },
     {
       "name": "Chromosphere",
@@ -70222,19 +70235,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 402
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -70249,7 +70249,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 404
@@ -70769,7 +70769,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 444
@@ -70795,7 +70795,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 446
@@ -70808,7 +70808,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 447
@@ -70821,7 +70821,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 448
@@ -70853,6 +70853,19 @@
       "rank": 450
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 451
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -70863,7 +70876,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 451
+      "rank": 452
     },
     {
       "name": "Chromosphere",
@@ -70872,19 +70885,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 452
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -70899,7 +70899,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 454
@@ -71419,7 +71419,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 494
@@ -71445,7 +71445,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 496
@@ -71458,7 +71458,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 497
@@ -71471,7 +71471,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 498
@@ -71503,6 +71503,19 @@
       "rank": 500
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 501
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -71513,7 +71526,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 501
+      "rank": 502
     },
     {
       "name": "Chromosphere",
@@ -71522,19 +71535,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 502
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -71549,7 +71549,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 504
@@ -72069,7 +72069,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 544
@@ -72095,7 +72095,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 546
@@ -72108,7 +72108,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 547
@@ -72121,7 +72121,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 548
@@ -72153,6 +72153,19 @@
       "rank": 550
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 551
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -72163,7 +72176,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 551
+      "rank": 552
     },
     {
       "name": "Chromosphere",
@@ -72172,19 +72185,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 552
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -72199,7 +72199,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 554
@@ -72719,7 +72719,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 594
@@ -72745,7 +72745,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 596
@@ -72758,7 +72758,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 597
@@ -72771,7 +72771,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 598
@@ -72803,6 +72803,19 @@
       "rank": 600
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 601
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -72813,7 +72826,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 601
+      "rank": 602
     },
     {
       "name": "Chromosphere",
@@ -72822,19 +72835,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 602
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -72849,7 +72849,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 604
@@ -73369,7 +73369,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 644
@@ -73395,7 +73395,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 646
@@ -73408,7 +73408,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 647
@@ -73421,7 +73421,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 648
@@ -73453,6 +73453,19 @@
       "rank": 650
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 651
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -73463,7 +73476,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 651
+      "rank": 652
     },
     {
       "name": "Chromosphere",
@@ -73472,19 +73485,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 652
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -73499,7 +73499,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 654
@@ -74019,7 +74019,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 694
@@ -74045,7 +74045,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 696
@@ -74058,7 +74058,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 697
@@ -74071,7 +74071,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 698
@@ -74103,6 +74103,19 @@
       "rank": 700
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 701
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -74113,7 +74126,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 701
+      "rank": 702
     },
     {
       "name": "Chromosphere",
@@ -74122,19 +74135,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 702
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -74149,7 +74149,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 704
@@ -74669,7 +74669,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 744
@@ -74695,7 +74695,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 746
@@ -74708,7 +74708,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 747
@@ -74721,7 +74721,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 748
@@ -74753,6 +74753,19 @@
       "rank": 750
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 751
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -74763,7 +74776,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 751
+      "rank": 752
     },
     {
       "name": "Chromosphere",
@@ -74772,19 +74785,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 752
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -74799,7 +74799,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 754
@@ -75319,7 +75319,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 794
@@ -75345,7 +75345,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 796
@@ -75358,7 +75358,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 797
@@ -75371,7 +75371,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 798
@@ -75403,6 +75403,19 @@
       "rank": 800
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 801
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -75413,7 +75426,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 801
+      "rank": 802
     },
     {
       "name": "Chromosphere",
@@ -75422,19 +75435,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 802
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -75449,7 +75449,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 804
@@ -75969,7 +75969,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 844
@@ -75995,7 +75995,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 846
@@ -76008,7 +76008,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 847
@@ -76021,7 +76021,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 848
@@ -76053,6 +76053,19 @@
       "rank": 850
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 851
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -76063,7 +76076,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 851
+      "rank": 852
     },
     {
       "name": "Chromosphere",
@@ -76072,19 +76085,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 852
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -76099,7 +76099,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 854
@@ -76619,7 +76619,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 894
@@ -76645,7 +76645,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 896
@@ -76658,7 +76658,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 897
@@ -76671,7 +76671,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 898
@@ -76703,6 +76703,19 @@
       "rank": 900
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 901
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -76713,7 +76726,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 901
+      "rank": 902
     },
     {
       "name": "Chromosphere",
@@ -76722,19 +76735,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 902
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -76749,7 +76749,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 904
@@ -77269,7 +77269,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 944
@@ -77295,7 +77295,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 946
@@ -77308,7 +77308,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 947
@@ -77321,7 +77321,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 948
@@ -77353,6 +77353,19 @@
       "rank": 950
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 951
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -77363,7 +77376,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 951
+      "rank": 952
     },
     {
       "name": "Chromosphere",
@@ -77372,19 +77385,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 952
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -77399,7 +77399,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 954
@@ -77919,7 +77919,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 994
@@ -77945,7 +77945,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 996
@@ -77958,7 +77958,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 997
@@ -77971,7 +77971,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 998
@@ -78003,6 +78003,19 @@
       "rank": 1000
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1001
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -78013,7 +78026,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1001
+      "rank": 1002
     },
     {
       "name": "Chromosphere",
@@ -78022,19 +78035,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1002
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -78049,7 +78049,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1004
@@ -78569,7 +78569,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1044
@@ -78595,7 +78595,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1046
@@ -78608,7 +78608,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1047
@@ -78621,7 +78621,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1048
@@ -78653,6 +78653,19 @@
       "rank": 1050
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1051
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -78663,7 +78676,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1051
+      "rank": 1052
     },
     {
       "name": "Chromosphere",
@@ -78672,19 +78685,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1052
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -78699,7 +78699,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1054
@@ -79219,7 +79219,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1094
@@ -79245,7 +79245,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1096
@@ -79258,7 +79258,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1097
@@ -79271,7 +79271,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1098
@@ -79303,6 +79303,19 @@
       "rank": 1100
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1101
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -79313,7 +79326,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1101
+      "rank": 1102
     },
     {
       "name": "Chromosphere",
@@ -79322,19 +79335,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1102
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -79349,7 +79349,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1104
@@ -79869,7 +79869,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1144
@@ -79895,7 +79895,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1146
@@ -79908,7 +79908,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1147
@@ -79921,7 +79921,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1148
@@ -79953,6 +79953,19 @@
       "rank": 1150
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1151
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -79963,7 +79976,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1151
+      "rank": 1152
     },
     {
       "name": "Chromosphere",
@@ -79972,19 +79985,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1152
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -79999,7 +79999,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1154
@@ -80519,7 +80519,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1194
@@ -80545,7 +80545,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1196
@@ -80558,7 +80558,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1197
@@ -80571,7 +80571,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1198
@@ -80603,6 +80603,19 @@
       "rank": 1200
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1201
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -80613,7 +80626,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1201
+      "rank": 1202
     },
     {
       "name": "Chromosphere",
@@ -80622,19 +80635,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1202
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -80649,7 +80649,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1204
@@ -81169,7 +81169,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1244
@@ -81195,7 +81195,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1246
@@ -81208,7 +81208,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1247
@@ -81221,7 +81221,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1248
@@ -81253,6 +81253,19 @@
       "rank": 1250
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1251
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -81263,7 +81276,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1251
+      "rank": 1252
     },
     {
       "name": "Chromosphere",
@@ -81272,19 +81285,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1252
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -81299,7 +81299,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1254
@@ -81819,7 +81819,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1294
@@ -81845,7 +81845,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1296
@@ -81858,7 +81858,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1297
@@ -81871,7 +81871,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1298
@@ -81903,6 +81903,19 @@
       "rank": 1300
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1301
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -81913,7 +81926,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1301
+      "rank": 1302
     },
     {
       "name": "Chromosphere",
@@ -81922,19 +81935,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1302
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -81949,7 +81949,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1304
@@ -82469,7 +82469,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1344
@@ -82495,7 +82495,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1346
@@ -82508,7 +82508,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1347
@@ -82521,7 +82521,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1348
@@ -82553,6 +82553,19 @@
       "rank": 1350
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1351
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -82563,7 +82576,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1351
+      "rank": 1352
     },
     {
       "name": "Chromosphere",
@@ -82572,19 +82585,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1352
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -82599,7 +82599,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1354
@@ -83119,7 +83119,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1394
@@ -83145,7 +83145,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1396
@@ -83158,7 +83158,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1397
@@ -83171,7 +83171,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1398
@@ -83203,6 +83203,19 @@
       "rank": 1400
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1401
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -83213,7 +83226,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1401
+      "rank": 1402
     },
     {
       "name": "Chromosphere",
@@ -83222,19 +83235,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1402
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -83249,7 +83249,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1404
@@ -83769,7 +83769,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1444
@@ -83795,7 +83795,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1446
@@ -83808,7 +83808,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1447
@@ -83821,7 +83821,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1448
@@ -83853,6 +83853,19 @@
       "rank": 1450
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1451
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -83863,7 +83876,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1451
+      "rank": 1452
     },
     {
       "name": "Chromosphere",
@@ -83872,19 +83885,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1452
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -83899,7 +83899,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1454
@@ -84419,7 +84419,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1494
@@ -84445,7 +84445,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1496
@@ -84458,7 +84458,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1497
@@ -84471,7 +84471,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1498
@@ -84503,6 +84503,19 @@
       "rank": 1500
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1501
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -84513,7 +84526,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1501
+      "rank": 1502
     },
     {
       "name": "Chromosphere",
@@ -84522,19 +84535,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1502
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -84549,7 +84549,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1504
@@ -85069,7 +85069,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1544
@@ -85095,7 +85095,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1546
@@ -85108,7 +85108,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1547
@@ -85121,7 +85121,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1548
@@ -85153,6 +85153,19 @@
       "rank": 1550
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1551
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -85163,7 +85176,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1551
+      "rank": 1552
     },
     {
       "name": "Chromosphere",
@@ -85172,19 +85185,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1552
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -85199,7 +85199,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1554
@@ -85719,7 +85719,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1594
@@ -85745,7 +85745,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1596
@@ -85758,7 +85758,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1597
@@ -85771,7 +85771,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1598
@@ -85803,6 +85803,19 @@
       "rank": 1600
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1601
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -85813,7 +85826,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1601
+      "rank": 1602
     },
     {
       "name": "Chromosphere",
@@ -85822,19 +85835,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1602
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -85849,7 +85849,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1604
@@ -86369,7 +86369,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1644
@@ -86395,7 +86395,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1646
@@ -86408,7 +86408,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1647
@@ -86421,7 +86421,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1648
@@ -86453,6 +86453,19 @@
       "rank": 1650
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1651
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -86463,7 +86476,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1651
+      "rank": 1652
     },
     {
       "name": "Chromosphere",
@@ -86472,19 +86485,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1652
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -86499,7 +86499,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1654
@@ -87019,7 +87019,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1694
@@ -87045,7 +87045,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1696
@@ -87058,7 +87058,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1697
@@ -87071,7 +87071,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1698
@@ -87103,6 +87103,19 @@
       "rank": 1700
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1701
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -87113,7 +87126,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1701
+      "rank": 1702
     },
     {
       "name": "Chromosphere",
@@ -87122,19 +87135,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1702
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -87149,7 +87149,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1704
@@ -87669,7 +87669,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1744
@@ -87695,7 +87695,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1746
@@ -87708,7 +87708,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1747
@@ -87721,7 +87721,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1748
@@ -87753,6 +87753,19 @@
       "rank": 1750
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1751
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -87763,7 +87776,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1751
+      "rank": 1752
     },
     {
       "name": "Chromosphere",
@@ -87772,19 +87785,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1752
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -87799,7 +87799,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1754
@@ -88319,7 +88319,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1794
@@ -88345,7 +88345,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1796
@@ -88358,7 +88358,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1797
@@ -88371,7 +88371,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1798
@@ -88403,6 +88403,19 @@
       "rank": 1800
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1801
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -88413,7 +88426,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1801
+      "rank": 1802
     },
     {
       "name": "Chromosphere",
@@ -88422,19 +88435,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1802
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -88449,7 +88449,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1804
@@ -88969,7 +88969,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1844
@@ -88995,7 +88995,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1846
@@ -89008,7 +89008,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1847
@@ -89021,7 +89021,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1848
@@ -89053,6 +89053,19 @@
       "rank": 1850
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1851
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -89063,7 +89076,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1851
+      "rank": 1852
     },
     {
       "name": "Chromosphere",
@@ -89072,19 +89085,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1852
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -89099,7 +89099,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1854
@@ -89619,7 +89619,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1894
@@ -89645,7 +89645,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1896
@@ -89658,7 +89658,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1897
@@ -89671,7 +89671,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1898
@@ -89703,6 +89703,19 @@
       "rank": 1900
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1901
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -89713,7 +89726,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1901
+      "rank": 1902
     },
     {
       "name": "Chromosphere",
@@ -89722,19 +89735,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1902
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -89749,7 +89749,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1904
@@ -90269,7 +90269,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1944
@@ -90295,7 +90295,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1946
@@ -90308,7 +90308,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1947
@@ -90321,7 +90321,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1948
@@ -90353,6 +90353,19 @@
       "rank": 1950
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 1951
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -90363,7 +90376,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 1951
+      "rank": 1952
     },
     {
       "name": "Chromosphere",
@@ -90372,19 +90385,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 1952
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -90399,7 +90399,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 1954
@@ -90919,7 +90919,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1994
@@ -90945,7 +90945,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1996
@@ -90958,7 +90958,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1997
@@ -90971,7 +90971,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 1998
@@ -91003,6 +91003,19 @@
       "rank": 2000
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 2001
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -91013,7 +91026,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 2001
+      "rank": 2002
     },
     {
       "name": "Chromosphere",
@@ -91022,19 +91035,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 2002
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -91049,7 +91049,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 2004
@@ -91569,7 +91569,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2044
@@ -91595,7 +91595,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2046
@@ -91608,7 +91608,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2047
@@ -91621,7 +91621,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2048
@@ -91653,6 +91653,19 @@
       "rank": 2050
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 2051
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -91663,7 +91676,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 2051
+      "rank": 2052
     },
     {
       "name": "Chromosphere",
@@ -91672,19 +91685,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 2052
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -91699,7 +91699,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 2054
@@ -92219,7 +92219,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2094
@@ -92245,7 +92245,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2096
@@ -92258,7 +92258,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2097
@@ -92271,7 +92271,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2098
@@ -92303,6 +92303,19 @@
       "rank": 2100
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 2101
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -92313,7 +92326,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 2101
+      "rank": 2102
     },
     {
       "name": "Chromosphere",
@@ -92322,19 +92335,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 2102
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -92349,7 +92349,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 2104
@@ -92869,7 +92869,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2144
@@ -92895,7 +92895,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2146
@@ -92908,7 +92908,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2147
@@ -92921,7 +92921,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2148
@@ -92953,6 +92953,19 @@
       "rank": 2150
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 2151
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -92963,7 +92976,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 2151
+      "rank": 2152
     },
     {
       "name": "Chromosphere",
@@ -92972,19 +92985,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 2152
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -92999,7 +92999,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 2154
@@ -93519,7 +93519,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2194
@@ -93545,7 +93545,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2196
@@ -93558,7 +93558,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2197
@@ -93571,7 +93571,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2198
@@ -93603,6 +93603,19 @@
       "rank": 2200
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 2201
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -93613,7 +93626,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 2201
+      "rank": 2202
     },
     {
       "name": "Chromosphere",
@@ -93622,19 +93635,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 2202
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -93649,7 +93649,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 2204
@@ -94169,7 +94169,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2244
@@ -94195,7 +94195,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2246
@@ -94208,7 +94208,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2247
@@ -94221,7 +94221,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2248
@@ -94253,6 +94253,19 @@
       "rank": 2250
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 2251
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -94263,7 +94276,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 2251
+      "rank": 2252
     },
     {
       "name": "Chromosphere",
@@ -94272,19 +94285,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 2252
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -94299,7 +94299,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 2254
@@ -94819,7 +94819,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2294
@@ -94845,7 +94845,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2296
@@ -94858,7 +94858,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2297
@@ -94871,7 +94871,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2298
@@ -94903,6 +94903,19 @@
       "rank": 2300
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 2301
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -94913,7 +94926,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 2301
+      "rank": 2302
     },
     {
       "name": "Chromosphere",
@@ -94922,19 +94935,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 2302
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -94949,7 +94949,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 2304
@@ -95469,7 +95469,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2344
@@ -95495,7 +95495,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2346
@@ -95508,7 +95508,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2347
@@ -95521,7 +95521,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2348
@@ -95553,6 +95553,19 @@
       "rank": 2350
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 2351
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -95563,7 +95576,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 2351
+      "rank": 2352
     },
     {
       "name": "Chromosphere",
@@ -95572,19 +95585,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 2352
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -95599,7 +95599,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 2354
@@ -96119,7 +96119,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2394
@@ -96145,7 +96145,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2396
@@ -96158,7 +96158,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2397
@@ -96171,7 +96171,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2398
@@ -96203,6 +96203,19 @@
       "rank": 2400
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 2401
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -96213,7 +96226,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 2401
+      "rank": 2402
     },
     {
       "name": "Chromosphere",
@@ -96222,19 +96235,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 2402
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -96249,7 +96249,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 2404
@@ -96769,7 +96769,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2444
@@ -96795,7 +96795,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2446
@@ -96808,7 +96808,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2447
@@ -96821,7 +96821,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2448
@@ -96853,6 +96853,19 @@
       "rank": 2450
     },
     {
+      "name": "Themero",
+      "dps": 632,
+      "burst": 508,
+      "ehp": 9158,
+      "score": 1013.69,
+      "tank": "SS",
+      "hybrid": "SSS",
+      "dpst": "SSS",
+      "overall": "SSS",
+      "cls": "archer",
+      "rank": 2451
+    },
+    {
       "name": "CchinaJack",
       "dps": 584,
       "burst": 525,
@@ -96863,7 +96876,7 @@
       "dpst": "SSS",
       "overall": "SSS",
       "cls": "archer",
-      "rank": 2451
+      "rank": 2452
     },
     {
       "name": "Chromosphere",
@@ -96872,19 +96885,6 @@
       "ehp": 9724,
       "score": 1013.18,
       "tank": "SSS",
-      "hybrid": "SSS",
-      "dpst": "SSS",
-      "overall": "SSS",
-      "cls": "archer",
-      "rank": 2452
-    },
-    {
-      "name": "Themero",
-      "dps": 611,
-      "burst": 525,
-      "ehp": 9039,
-      "score": 1012.97,
-      "tank": "SS",
       "hybrid": "SSS",
       "dpst": "SSS",
       "overall": "SSS",
@@ -96899,7 +96899,7 @@
       "score": 1012.69,
       "tank": "SS",
       "hybrid": "SSS",
-      "dpst": "SSS",
+      "dpst": "SS",
       "overall": "SSS",
       "cls": "archer",
       "rank": 2454
@@ -97419,7 +97419,7 @@
       "score": 1007.95,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2494
@@ -97445,7 +97445,7 @@
       "score": 1007.84,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2496
@@ -97458,7 +97458,7 @@
       "score": 1007.81,
       "tank": "S",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2497
@@ -97471,7 +97471,7 @@
       "score": 1007.8,
       "tank": "SS",
       "hybrid": "SS",
-      "dpst": "SS",
+      "dpst": "S",
       "overall": "SS",
       "cls": "archer",
       "rank": 2498
