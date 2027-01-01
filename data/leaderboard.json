@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetchedAt": "2027-01-01T06:19:53.686Z",
+  "fetchedAt": "2027-01-01T19:44:05.243Z",
   "rows": [
     {
       "name": "KnightOfFaith",
@@ -94,6 +94,19 @@
       "rank": 7
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 8
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -104,7 +117,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 8
+      "rank": 9
     },
     {
       "name": "windstyle",
@@ -117,7 +130,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 9
+      "rank": 10
     },
     {
       "name": "Sworduozi",
@@ -130,7 +143,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 10
+      "rank": 11
     },
     {
       "name": "MaricioZ",
@@ -143,7 +156,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 11
+      "rank": 12
     },
     {
       "name": "bga",
@@ -156,7 +169,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 12
+      "rank": 13
     },
     {
       "name": "Dunster",
@@ -164,19 +177,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 13
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -744,6 +744,19 @@
       "rank": 57
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 58
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -754,7 +767,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 58
+      "rank": 59
     },
     {
       "name": "windstyle",
@@ -767,7 +780,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 59
+      "rank": 60
     },
     {
       "name": "Sworduozi",
@@ -780,7 +793,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 60
+      "rank": 61
     },
     {
       "name": "MaricioZ",
@@ -793,7 +806,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 61
+      "rank": 62
     },
     {
       "name": "bga",
@@ -806,7 +819,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 62
+      "rank": 63
     },
     {
       "name": "Dunster",
@@ -814,19 +827,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 63
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -1394,6 +1394,19 @@
       "rank": 107
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 108
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -1404,7 +1417,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 108
+      "rank": 109
     },
     {
       "name": "windstyle",
@@ -1417,7 +1430,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 109
+      "rank": 110
     },
     {
       "name": "Sworduozi",
@@ -1430,7 +1443,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 110
+      "rank": 111
     },
     {
       "name": "MaricioZ",
@@ -1443,7 +1456,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 111
+      "rank": 112
     },
     {
       "name": "bga",
@@ -1456,7 +1469,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 112
+      "rank": 113
     },
     {
       "name": "Dunster",
@@ -1464,19 +1477,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 113
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -2044,6 +2044,19 @@
       "rank": 157
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 158
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -2054,7 +2067,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 158
+      "rank": 159
     },
     {
       "name": "windstyle",
@@ -2067,7 +2080,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 159
+      "rank": 160
     },
     {
       "name": "Sworduozi",
@@ -2080,7 +2093,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 160
+      "rank": 161
     },
     {
       "name": "MaricioZ",
@@ -2093,7 +2106,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 161
+      "rank": 162
     },
     {
       "name": "bga",
@@ -2106,7 +2119,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 162
+      "rank": 163
     },
     {
       "name": "Dunster",
@@ -2114,19 +2127,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 163
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -2694,6 +2694,19 @@
       "rank": 207
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 208
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -2704,7 +2717,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 208
+      "rank": 209
     },
     {
       "name": "windstyle",
@@ -2717,7 +2730,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 209
+      "rank": 210
     },
     {
       "name": "Sworduozi",
@@ -2730,7 +2743,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 210
+      "rank": 211
     },
     {
       "name": "MaricioZ",
@@ -2743,7 +2756,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 211
+      "rank": 212
     },
     {
       "name": "bga",
@@ -2756,7 +2769,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 212
+      "rank": 213
     },
     {
       "name": "Dunster",
@@ -2764,19 +2777,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 213
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -3344,6 +3344,19 @@
       "rank": 257
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 258
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -3354,7 +3367,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 258
+      "rank": 259
     },
     {
       "name": "windstyle",
@@ -3367,7 +3380,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 259
+      "rank": 260
     },
     {
       "name": "Sworduozi",
@@ -3380,7 +3393,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 260
+      "rank": 261
     },
     {
       "name": "MaricioZ",
@@ -3393,7 +3406,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 261
+      "rank": 262
     },
     {
       "name": "bga",
@@ -3406,7 +3419,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 262
+      "rank": 263
     },
     {
       "name": "Dunster",
@@ -3414,19 +3427,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 263
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -3994,6 +3994,19 @@
       "rank": 307
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 308
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -4004,7 +4017,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 308
+      "rank": 309
     },
     {
       "name": "windstyle",
@@ -4017,7 +4030,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 309
+      "rank": 310
     },
     {
       "name": "Sworduozi",
@@ -4030,7 +4043,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 310
+      "rank": 311
     },
     {
       "name": "MaricioZ",
@@ -4043,7 +4056,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 311
+      "rank": 312
     },
     {
       "name": "bga",
@@ -4056,7 +4069,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 312
+      "rank": 313
     },
     {
       "name": "Dunster",
@@ -4064,19 +4077,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 313
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -4644,6 +4644,19 @@
       "rank": 357
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 358
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -4654,7 +4667,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 358
+      "rank": 359
     },
     {
       "name": "windstyle",
@@ -4667,7 +4680,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 359
+      "rank": 360
     },
     {
       "name": "Sworduozi",
@@ -4680,7 +4693,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 360
+      "rank": 361
     },
     {
       "name": "MaricioZ",
@@ -4693,7 +4706,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 361
+      "rank": 362
     },
     {
       "name": "bga",
@@ -4706,7 +4719,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 362
+      "rank": 363
     },
     {
       "name": "Dunster",
@@ -4714,19 +4727,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 363
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -5294,6 +5294,19 @@
       "rank": 407
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 408
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -5304,7 +5317,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 408
+      "rank": 409
     },
     {
       "name": "windstyle",
@@ -5317,7 +5330,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 409
+      "rank": 410
     },
     {
       "name": "Sworduozi",
@@ -5330,7 +5343,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 410
+      "rank": 411
     },
     {
       "name": "MaricioZ",
@@ -5343,7 +5356,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 411
+      "rank": 412
     },
     {
       "name": "bga",
@@ -5356,7 +5369,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 412
+      "rank": 413
     },
     {
       "name": "Dunster",
@@ -5364,19 +5377,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 413
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -5944,6 +5944,19 @@
       "rank": 457
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 458
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -5954,7 +5967,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 458
+      "rank": 459
     },
     {
       "name": "windstyle",
@@ -5967,7 +5980,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 459
+      "rank": 460
     },
     {
       "name": "Sworduozi",
@@ -5980,7 +5993,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 460
+      "rank": 461
     },
     {
       "name": "MaricioZ",
@@ -5993,7 +6006,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 461
+      "rank": 462
     },
     {
       "name": "bga",
@@ -6006,7 +6019,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 462
+      "rank": 463
     },
     {
       "name": "Dunster",
@@ -6014,19 +6027,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 463
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -6594,6 +6594,19 @@
       "rank": 507
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 508
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -6604,7 +6617,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 508
+      "rank": 509
     },
     {
       "name": "windstyle",
@@ -6617,7 +6630,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 509
+      "rank": 510
     },
     {
       "name": "Sworduozi",
@@ -6630,7 +6643,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 510
+      "rank": 511
     },
     {
       "name": "MaricioZ",
@@ -6643,7 +6656,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 511
+      "rank": 512
     },
     {
       "name": "bga",
@@ -6656,7 +6669,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 512
+      "rank": 513
     },
     {
       "name": "Dunster",
@@ -6664,19 +6677,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 513
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -7244,6 +7244,19 @@
       "rank": 557
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 558
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -7254,7 +7267,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 558
+      "rank": 559
     },
     {
       "name": "windstyle",
@@ -7267,7 +7280,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 559
+      "rank": 560
     },
     {
       "name": "Sworduozi",
@@ -7280,7 +7293,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 560
+      "rank": 561
     },
     {
       "name": "MaricioZ",
@@ -7293,7 +7306,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 561
+      "rank": 562
     },
     {
       "name": "bga",
@@ -7306,7 +7319,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 562
+      "rank": 563
     },
     {
       "name": "Dunster",
@@ -7314,19 +7327,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 563
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -7894,6 +7894,19 @@
       "rank": 607
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 608
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -7904,7 +7917,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 608
+      "rank": 609
     },
     {
       "name": "windstyle",
@@ -7917,7 +7930,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 609
+      "rank": 610
     },
     {
       "name": "Sworduozi",
@@ -7930,7 +7943,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 610
+      "rank": 611
     },
     {
       "name": "MaricioZ",
@@ -7943,7 +7956,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 611
+      "rank": 612
     },
     {
       "name": "bga",
@@ -7956,7 +7969,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 612
+      "rank": 613
     },
     {
       "name": "Dunster",
@@ -7964,19 +7977,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 613
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -8544,6 +8544,19 @@
       "rank": 657
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 658
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -8554,7 +8567,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 658
+      "rank": 659
     },
     {
       "name": "windstyle",
@@ -8567,7 +8580,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 659
+      "rank": 660
     },
     {
       "name": "Sworduozi",
@@ -8580,7 +8593,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 660
+      "rank": 661
     },
     {
       "name": "MaricioZ",
@@ -8593,7 +8606,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 661
+      "rank": 662
     },
     {
       "name": "bga",
@@ -8606,7 +8619,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 662
+      "rank": 663
     },
     {
       "name": "Dunster",
@@ -8614,19 +8627,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 663
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -9194,6 +9194,19 @@
       "rank": 707
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 708
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -9204,7 +9217,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 708
+      "rank": 709
     },
     {
       "name": "windstyle",
@@ -9217,7 +9230,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 709
+      "rank": 710
     },
     {
       "name": "Sworduozi",
@@ -9230,7 +9243,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 710
+      "rank": 711
     },
     {
       "name": "MaricioZ",
@@ -9243,7 +9256,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 711
+      "rank": 712
     },
     {
       "name": "bga",
@@ -9256,7 +9269,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 712
+      "rank": 713
     },
     {
       "name": "Dunster",
@@ -9264,19 +9277,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 713
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -9844,6 +9844,19 @@
       "rank": 757
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 758
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -9854,7 +9867,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 758
+      "rank": 759
     },
     {
       "name": "windstyle",
@@ -9867,7 +9880,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 759
+      "rank": 760
     },
     {
       "name": "Sworduozi",
@@ -9880,7 +9893,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 760
+      "rank": 761
     },
     {
       "name": "MaricioZ",
@@ -9893,7 +9906,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 761
+      "rank": 762
     },
     {
       "name": "bga",
@@ -9906,7 +9919,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 762
+      "rank": 763
     },
     {
       "name": "Dunster",
@@ -9914,19 +9927,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 763
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -10494,6 +10494,19 @@
       "rank": 807
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 808
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -10504,7 +10517,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 808
+      "rank": 809
     },
     {
       "name": "windstyle",
@@ -10517,7 +10530,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 809
+      "rank": 810
     },
     {
       "name": "Sworduozi",
@@ -10530,7 +10543,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 810
+      "rank": 811
     },
     {
       "name": "MaricioZ",
@@ -10543,7 +10556,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 811
+      "rank": 812
     },
     {
       "name": "bga",
@@ -10556,7 +10569,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 812
+      "rank": 813
     },
     {
       "name": "Dunster",
@@ -10564,19 +10577,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 813
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -11144,6 +11144,19 @@
       "rank": 857
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 858
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -11154,7 +11167,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 858
+      "rank": 859
     },
     {
       "name": "windstyle",
@@ -11167,7 +11180,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 859
+      "rank": 860
     },
     {
       "name": "Sworduozi",
@@ -11180,7 +11193,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 860
+      "rank": 861
     },
     {
       "name": "MaricioZ",
@@ -11193,7 +11206,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 861
+      "rank": 862
     },
     {
       "name": "bga",
@@ -11206,7 +11219,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 862
+      "rank": 863
     },
     {
       "name": "Dunster",
@@ -11214,19 +11227,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 863
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -11794,6 +11794,19 @@
       "rank": 907
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 908
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -11804,7 +11817,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 908
+      "rank": 909
     },
     {
       "name": "windstyle",
@@ -11817,7 +11830,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 909
+      "rank": 910
     },
     {
       "name": "Sworduozi",
@@ -11830,7 +11843,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 910
+      "rank": 911
     },
     {
       "name": "MaricioZ",
@@ -11843,7 +11856,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 911
+      "rank": 912
     },
     {
       "name": "bga",
@@ -11856,7 +11869,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 912
+      "rank": 913
     },
     {
       "name": "Dunster",
@@ -11864,19 +11877,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 913
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -12444,6 +12444,19 @@
       "rank": 957
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 958
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -12454,7 +12467,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 958
+      "rank": 959
     },
     {
       "name": "windstyle",
@@ -12467,7 +12480,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 959
+      "rank": 960
     },
     {
       "name": "Sworduozi",
@@ -12480,7 +12493,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 960
+      "rank": 961
     },
     {
       "name": "MaricioZ",
@@ -12493,7 +12506,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 961
+      "rank": 962
     },
     {
       "name": "bga",
@@ -12506,7 +12519,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 962
+      "rank": 963
     },
     {
       "name": "Dunster",
@@ -12514,19 +12527,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 963
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -13094,6 +13094,19 @@
       "rank": 1007
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1008
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -13104,7 +13117,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1008
+      "rank": 1009
     },
     {
       "name": "windstyle",
@@ -13117,7 +13130,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1009
+      "rank": 1010
     },
     {
       "name": "Sworduozi",
@@ -13130,7 +13143,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1010
+      "rank": 1011
     },
     {
       "name": "MaricioZ",
@@ -13143,7 +13156,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1011
+      "rank": 1012
     },
     {
       "name": "bga",
@@ -13156,7 +13169,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1012
+      "rank": 1013
     },
     {
       "name": "Dunster",
@@ -13164,19 +13177,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1013
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -13744,6 +13744,19 @@
       "rank": 1057
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1058
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -13754,7 +13767,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1058
+      "rank": 1059
     },
     {
       "name": "windstyle",
@@ -13767,7 +13780,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1059
+      "rank": 1060
     },
     {
       "name": "Sworduozi",
@@ -13780,7 +13793,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1060
+      "rank": 1061
     },
     {
       "name": "MaricioZ",
@@ -13793,7 +13806,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1061
+      "rank": 1062
     },
     {
       "name": "bga",
@@ -13806,7 +13819,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1062
+      "rank": 1063
     },
     {
       "name": "Dunster",
@@ -13814,19 +13827,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1063
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -14394,6 +14394,19 @@
       "rank": 1107
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1108
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -14404,7 +14417,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1108
+      "rank": 1109
     },
     {
       "name": "windstyle",
@@ -14417,7 +14430,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1109
+      "rank": 1110
     },
     {
       "name": "Sworduozi",
@@ -14430,7 +14443,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1110
+      "rank": 1111
     },
     {
       "name": "MaricioZ",
@@ -14443,7 +14456,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1111
+      "rank": 1112
     },
     {
       "name": "bga",
@@ -14456,7 +14469,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1112
+      "rank": 1113
     },
     {
       "name": "Dunster",
@@ -14464,19 +14477,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1113
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -15044,6 +15044,19 @@
       "rank": 1157
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1158
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -15054,7 +15067,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1158
+      "rank": 1159
     },
     {
       "name": "windstyle",
@@ -15067,7 +15080,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1159
+      "rank": 1160
     },
     {
       "name": "Sworduozi",
@@ -15080,7 +15093,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1160
+      "rank": 1161
     },
     {
       "name": "MaricioZ",
@@ -15093,7 +15106,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1161
+      "rank": 1162
     },
     {
       "name": "bga",
@@ -15106,7 +15119,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1162
+      "rank": 1163
     },
     {
       "name": "Dunster",
@@ -15114,19 +15127,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1163
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -15694,6 +15694,19 @@
       "rank": 1207
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1208
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -15704,7 +15717,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1208
+      "rank": 1209
     },
     {
       "name": "windstyle",
@@ -15717,7 +15730,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1209
+      "rank": 1210
     },
     {
       "name": "Sworduozi",
@@ -15730,7 +15743,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1210
+      "rank": 1211
     },
     {
       "name": "MaricioZ",
@@ -15743,7 +15756,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1211
+      "rank": 1212
     },
     {
       "name": "bga",
@@ -15756,7 +15769,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1212
+      "rank": 1213
     },
     {
       "name": "Dunster",
@@ -15764,19 +15777,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1213
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -16344,6 +16344,19 @@
       "rank": 1257
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1258
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -16354,7 +16367,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1258
+      "rank": 1259
     },
     {
       "name": "windstyle",
@@ -16367,7 +16380,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1259
+      "rank": 1260
     },
     {
       "name": "Sworduozi",
@@ -16380,7 +16393,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1260
+      "rank": 1261
     },
     {
       "name": "MaricioZ",
@@ -16393,7 +16406,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1261
+      "rank": 1262
     },
     {
       "name": "bga",
@@ -16406,7 +16419,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1262
+      "rank": 1263
     },
     {
       "name": "Dunster",
@@ -16414,19 +16427,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1263
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -16994,6 +16994,19 @@
       "rank": 1307
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1308
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -17004,7 +17017,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1308
+      "rank": 1309
     },
     {
       "name": "windstyle",
@@ -17017,7 +17030,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1309
+      "rank": 1310
     },
     {
       "name": "Sworduozi",
@@ -17030,7 +17043,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1310
+      "rank": 1311
     },
     {
       "name": "MaricioZ",
@@ -17043,7 +17056,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1311
+      "rank": 1312
     },
     {
       "name": "bga",
@@ -17056,7 +17069,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1312
+      "rank": 1313
     },
     {
       "name": "Dunster",
@@ -17064,19 +17077,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1313
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -17644,6 +17644,19 @@
       "rank": 1357
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1358
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -17654,7 +17667,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1358
+      "rank": 1359
     },
     {
       "name": "windstyle",
@@ -17667,7 +17680,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1359
+      "rank": 1360
     },
     {
       "name": "Sworduozi",
@@ -17680,7 +17693,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1360
+      "rank": 1361
     },
     {
       "name": "MaricioZ",
@@ -17693,7 +17706,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1361
+      "rank": 1362
     },
     {
       "name": "bga",
@@ -17706,7 +17719,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1362
+      "rank": 1363
     },
     {
       "name": "Dunster",
@@ -17714,19 +17727,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1363
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -18294,6 +18294,19 @@
       "rank": 1407
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1408
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -18304,7 +18317,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1408
+      "rank": 1409
     },
     {
       "name": "windstyle",
@@ -18317,7 +18330,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1409
+      "rank": 1410
     },
     {
       "name": "Sworduozi",
@@ -18330,7 +18343,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1410
+      "rank": 1411
     },
     {
       "name": "MaricioZ",
@@ -18343,7 +18356,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1411
+      "rank": 1412
     },
     {
       "name": "bga",
@@ -18356,7 +18369,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1412
+      "rank": 1413
     },
     {
       "name": "Dunster",
@@ -18364,19 +18377,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1413
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -18944,6 +18944,19 @@
       "rank": 1457
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1458
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -18954,7 +18967,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1458
+      "rank": 1459
     },
     {
       "name": "windstyle",
@@ -18967,7 +18980,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1459
+      "rank": 1460
     },
     {
       "name": "Sworduozi",
@@ -18980,7 +18993,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1460
+      "rank": 1461
     },
     {
       "name": "MaricioZ",
@@ -18993,7 +19006,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1461
+      "rank": 1462
     },
     {
       "name": "bga",
@@ -19006,7 +19019,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1462
+      "rank": 1463
     },
     {
       "name": "Dunster",
@@ -19014,19 +19027,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1463
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -19594,6 +19594,19 @@
       "rank": 1507
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1508
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -19604,7 +19617,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1508
+      "rank": 1509
     },
     {
       "name": "windstyle",
@@ -19617,7 +19630,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1509
+      "rank": 1510
     },
     {
       "name": "Sworduozi",
@@ -19630,7 +19643,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1510
+      "rank": 1511
     },
     {
       "name": "MaricioZ",
@@ -19643,7 +19656,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1511
+      "rank": 1512
     },
     {
       "name": "bga",
@@ -19656,7 +19669,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1512
+      "rank": 1513
     },
     {
       "name": "Dunster",
@@ -19664,19 +19677,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1513
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -20244,6 +20244,19 @@
       "rank": 1557
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1558
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -20254,7 +20267,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1558
+      "rank": 1559
     },
     {
       "name": "windstyle",
@@ -20267,7 +20280,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1559
+      "rank": 1560
     },
     {
       "name": "Sworduozi",
@@ -20280,7 +20293,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1560
+      "rank": 1561
     },
     {
       "name": "MaricioZ",
@@ -20293,7 +20306,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1561
+      "rank": 1562
     },
     {
       "name": "bga",
@@ -20306,7 +20319,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1562
+      "rank": 1563
     },
     {
       "name": "Dunster",
@@ -20314,19 +20327,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1563
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -20894,6 +20894,19 @@
       "rank": 1607
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1608
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -20904,7 +20917,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1608
+      "rank": 1609
     },
     {
       "name": "windstyle",
@@ -20917,7 +20930,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1609
+      "rank": 1610
     },
     {
       "name": "Sworduozi",
@@ -20930,7 +20943,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1610
+      "rank": 1611
     },
     {
       "name": "MaricioZ",
@@ -20943,7 +20956,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1611
+      "rank": 1612
     },
     {
       "name": "bga",
@@ -20956,7 +20969,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1612
+      "rank": 1613
     },
     {
       "name": "Dunster",
@@ -20964,19 +20977,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1613
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -21544,6 +21544,19 @@
       "rank": 1657
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1658
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -21554,7 +21567,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1658
+      "rank": 1659
     },
     {
       "name": "windstyle",
@@ -21567,7 +21580,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1659
+      "rank": 1660
     },
     {
       "name": "Sworduozi",
@@ -21580,7 +21593,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1660
+      "rank": 1661
     },
     {
       "name": "MaricioZ",
@@ -21593,7 +21606,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1661
+      "rank": 1662
     },
     {
       "name": "bga",
@@ -21606,7 +21619,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1662
+      "rank": 1663
     },
     {
       "name": "Dunster",
@@ -21614,19 +21627,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1663
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -22194,6 +22194,19 @@
       "rank": 1707
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1708
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -22204,7 +22217,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1708
+      "rank": 1709
     },
     {
       "name": "windstyle",
@@ -22217,7 +22230,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1709
+      "rank": 1710
     },
     {
       "name": "Sworduozi",
@@ -22230,7 +22243,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1710
+      "rank": 1711
     },
     {
       "name": "MaricioZ",
@@ -22243,7 +22256,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1711
+      "rank": 1712
     },
     {
       "name": "bga",
@@ -22256,7 +22269,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1712
+      "rank": 1713
     },
     {
       "name": "Dunster",
@@ -22264,19 +22277,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1713
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -22844,6 +22844,19 @@
       "rank": 1757
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1758
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -22854,7 +22867,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1758
+      "rank": 1759
     },
     {
       "name": "windstyle",
@@ -22867,7 +22880,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1759
+      "rank": 1760
     },
     {
       "name": "Sworduozi",
@@ -22880,7 +22893,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1760
+      "rank": 1761
     },
     {
       "name": "MaricioZ",
@@ -22893,7 +22906,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1761
+      "rank": 1762
     },
     {
       "name": "bga",
@@ -22906,7 +22919,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1762
+      "rank": 1763
     },
     {
       "name": "Dunster",
@@ -22914,19 +22927,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1763
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -23494,6 +23494,19 @@
       "rank": 1807
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1808
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -23504,7 +23517,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1808
+      "rank": 1809
     },
     {
       "name": "windstyle",
@@ -23517,7 +23530,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1809
+      "rank": 1810
     },
     {
       "name": "Sworduozi",
@@ -23530,7 +23543,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1810
+      "rank": 1811
     },
     {
       "name": "MaricioZ",
@@ -23543,7 +23556,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1811
+      "rank": 1812
     },
     {
       "name": "bga",
@@ -23556,7 +23569,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1812
+      "rank": 1813
     },
     {
       "name": "Dunster",
@@ -23564,19 +23577,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1813
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -24144,6 +24144,19 @@
       "rank": 1857
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1858
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -24154,7 +24167,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1858
+      "rank": 1859
     },
     {
       "name": "windstyle",
@@ -24167,7 +24180,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1859
+      "rank": 1860
     },
     {
       "name": "Sworduozi",
@@ -24180,7 +24193,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1860
+      "rank": 1861
     },
     {
       "name": "MaricioZ",
@@ -24193,7 +24206,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1861
+      "rank": 1862
     },
     {
       "name": "bga",
@@ -24206,7 +24219,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1862
+      "rank": 1863
     },
     {
       "name": "Dunster",
@@ -24214,19 +24227,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1863
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -24794,6 +24794,19 @@
       "rank": 1907
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1908
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -24804,7 +24817,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1908
+      "rank": 1909
     },
     {
       "name": "windstyle",
@@ -24817,7 +24830,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1909
+      "rank": 1910
     },
     {
       "name": "Sworduozi",
@@ -24830,7 +24843,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1910
+      "rank": 1911
     },
     {
       "name": "MaricioZ",
@@ -24843,7 +24856,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1911
+      "rank": 1912
     },
     {
       "name": "bga",
@@ -24856,7 +24869,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1912
+      "rank": 1913
     },
     {
       "name": "Dunster",
@@ -24864,19 +24877,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1913
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -25444,6 +25444,19 @@
       "rank": 1957
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 1958
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -25454,7 +25467,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1958
+      "rank": 1959
     },
     {
       "name": "windstyle",
@@ -25467,7 +25480,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1959
+      "rank": 1960
     },
     {
       "name": "Sworduozi",
@@ -25480,7 +25493,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1960
+      "rank": 1961
     },
     {
       "name": "MaricioZ",
@@ -25493,7 +25506,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1961
+      "rank": 1962
     },
     {
       "name": "bga",
@@ -25506,7 +25519,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 1962
+      "rank": 1963
     },
     {
       "name": "Dunster",
@@ -25514,19 +25527,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 1963
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -26094,6 +26094,19 @@
       "rank": 2007
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 2008
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -26104,7 +26117,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2008
+      "rank": 2009
     },
     {
       "name": "windstyle",
@@ -26117,7 +26130,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2009
+      "rank": 2010
     },
     {
       "name": "Sworduozi",
@@ -26130,7 +26143,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2010
+      "rank": 2011
     },
     {
       "name": "MaricioZ",
@@ -26143,7 +26156,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2011
+      "rank": 2012
     },
     {
       "name": "bga",
@@ -26156,7 +26169,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2012
+      "rank": 2013
     },
     {
       "name": "Dunster",
@@ -26164,19 +26177,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 2013
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -26744,6 +26744,19 @@
       "rank": 2057
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 2058
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -26754,7 +26767,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2058
+      "rank": 2059
     },
     {
       "name": "windstyle",
@@ -26767,7 +26780,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2059
+      "rank": 2060
     },
     {
       "name": "Sworduozi",
@@ -26780,7 +26793,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2060
+      "rank": 2061
     },
     {
       "name": "MaricioZ",
@@ -26793,7 +26806,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2061
+      "rank": 2062
     },
     {
       "name": "bga",
@@ -26806,7 +26819,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2062
+      "rank": 2063
     },
     {
       "name": "Dunster",
@@ -26814,19 +26827,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 2063
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -27394,6 +27394,19 @@
       "rank": 2107
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 2108
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -27404,7 +27417,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2108
+      "rank": 2109
     },
     {
       "name": "windstyle",
@@ -27417,7 +27430,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2109
+      "rank": 2110
     },
     {
       "name": "Sworduozi",
@@ -27430,7 +27443,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2110
+      "rank": 2111
     },
     {
       "name": "MaricioZ",
@@ -27443,7 +27456,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2111
+      "rank": 2112
     },
     {
       "name": "bga",
@@ -27456,7 +27469,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2112
+      "rank": 2113
     },
     {
       "name": "Dunster",
@@ -27464,19 +27477,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 2113
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -28044,6 +28044,19 @@
       "rank": 2157
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 2158
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -28054,7 +28067,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2158
+      "rank": 2159
     },
     {
       "name": "windstyle",
@@ -28067,7 +28080,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2159
+      "rank": 2160
     },
     {
       "name": "Sworduozi",
@@ -28080,7 +28093,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2160
+      "rank": 2161
     },
     {
       "name": "MaricioZ",
@@ -28093,7 +28106,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2161
+      "rank": 2162
     },
     {
       "name": "bga",
@@ -28106,7 +28119,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2162
+      "rank": 2163
     },
     {
       "name": "Dunster",
@@ -28114,19 +28127,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 2163
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -28694,6 +28694,19 @@
       "rank": 2207
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 2208
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -28704,7 +28717,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2208
+      "rank": 2209
     },
     {
       "name": "windstyle",
@@ -28717,7 +28730,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2209
+      "rank": 2210
     },
     {
       "name": "Sworduozi",
@@ -28730,7 +28743,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2210
+      "rank": 2211
     },
     {
       "name": "MaricioZ",
@@ -28743,7 +28756,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2211
+      "rank": 2212
     },
     {
       "name": "bga",
@@ -28756,7 +28769,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2212
+      "rank": 2213
     },
     {
       "name": "Dunster",
@@ -28764,19 +28777,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 2213
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -29344,6 +29344,19 @@
       "rank": 2257
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 2258
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -29354,7 +29367,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2258
+      "rank": 2259
     },
     {
       "name": "windstyle",
@@ -29367,7 +29380,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2259
+      "rank": 2260
     },
     {
       "name": "Sworduozi",
@@ -29380,7 +29393,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2260
+      "rank": 2261
     },
     {
       "name": "MaricioZ",
@@ -29393,7 +29406,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2261
+      "rank": 2262
     },
     {
       "name": "bga",
@@ -29406,7 +29419,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2262
+      "rank": 2263
     },
     {
       "name": "Dunster",
@@ -29414,19 +29427,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 2263
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -29994,6 +29994,19 @@
       "rank": 2307
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 2308
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -30004,7 +30017,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2308
+      "rank": 2309
     },
     {
       "name": "windstyle",
@@ -30017,7 +30030,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2309
+      "rank": 2310
     },
     {
       "name": "Sworduozi",
@@ -30030,7 +30043,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2310
+      "rank": 2311
     },
     {
       "name": "MaricioZ",
@@ -30043,7 +30056,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2311
+      "rank": 2312
     },
     {
       "name": "bga",
@@ -30056,7 +30069,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2312
+      "rank": 2313
     },
     {
       "name": "Dunster",
@@ -30064,19 +30077,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 2313
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -30644,6 +30644,19 @@
       "rank": 2357
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 2358
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -30654,7 +30667,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2358
+      "rank": 2359
     },
     {
       "name": "windstyle",
@@ -30667,7 +30680,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2359
+      "rank": 2360
     },
     {
       "name": "Sworduozi",
@@ -30680,7 +30693,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2360
+      "rank": 2361
     },
     {
       "name": "MaricioZ",
@@ -30693,7 +30706,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2361
+      "rank": 2362
     },
     {
       "name": "bga",
@@ -30706,7 +30719,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2362
+      "rank": 2363
     },
     {
       "name": "Dunster",
@@ -30714,19 +30727,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 2363
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -31294,6 +31294,19 @@
       "rank": 2407
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 2408
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -31304,7 +31317,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2408
+      "rank": 2409
     },
     {
       "name": "windstyle",
@@ -31317,7 +31330,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2409
+      "rank": 2410
     },
     {
       "name": "Sworduozi",
@@ -31330,7 +31343,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2410
+      "rank": 2411
     },
     {
       "name": "MaricioZ",
@@ -31343,7 +31356,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2411
+      "rank": 2412
     },
     {
       "name": "bga",
@@ -31356,7 +31369,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2412
+      "rank": 2413
     },
     {
       "name": "Dunster",
@@ -31364,19 +31377,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 2413
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
@@ -31944,6 +31944,19 @@
       "rank": 2457
     },
     {
+      "name": "ShukketsuArashi",
+      "dps": 504,
+      "burst": 365,
+      "ehp": 13248,
+      "score": 1013.57,
+      "tank": "B+",
+      "hybrid": "SS",
+      "dpst": "SSS",
+      "overall": "SS",
+      "cls": "warrior",
+      "rank": 2458
+    },
+    {
       "name": "Protecting",
       "dps": 503,
       "burst": 381,
@@ -31954,7 +31967,7 @@
       "dpst": "SSS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2458
+      "rank": 2459
     },
     {
       "name": "windstyle",
@@ -31967,7 +31980,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2459
+      "rank": 2460
     },
     {
       "name": "Sworduozi",
@@ -31980,7 +31993,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2460
+      "rank": 2461
     },
     {
       "name": "MaricioZ",
@@ -31993,7 +32006,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2461
+      "rank": 2462
     },
     {
       "name": "bga",
@@ -32006,7 +32019,7 @@
       "dpst": "SS",
       "overall": "SS",
       "cls": "warrior",
-      "rank": 2462
+      "rank": 2463
     },
     {
       "name": "Dunster",
@@ -32014,19 +32027,6 @@
       "burst": 359,
       "ehp": 14410,
       "score": 1012.54,
-      "tank": "B+",
-      "hybrid": "SS",
-      "dpst": "SS",
-      "overall": "SS",
-      "cls": "warrior",
-      "rank": 2463
-    },
-    {
-      "name": "ShukketsuArashi",
-      "dps": 500,
-      "burst": 362,
-      "ehp": 13257,
-      "score": 1012.5,
       "tank": "B+",
       "hybrid": "SS",
       "dpst": "SS",
